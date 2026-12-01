@@ -114,7 +114,15 @@ function processFile(file, dm) {
     try { obj = JSON.parse(m[1]); } catch (e) { continue; }
     if (!obj || typeof obj !== 'object' || Array.isArray(obj)) continue;
     if (!isPageType(obj['@type'])) continue;
-    if (obj.datePublished && obj.dateModified) return null; // 已完整,不动
+    if (obj.datePublished && obj.dateModified) {
+      // 已有日期不等于不用管:内容再次提交后,dateModified 必须跟着文件最后一次提交走,
+      // 否则页面改了而 schema 与可见日期永远停在首次注入那天(实测 2026-12 内容更新后仍显示 11-28)。
+      const cur = String(obj.dateModified).slice(0, 10);
+      if (!mod || cur >= mod) return null;
+      const nextDm = Object.assign({}, obj, { dateModified: mod });
+      patched = { from: m[0], to: '<script type="application/ld+json">\n' + JSON.stringify(nextDm, null, 2) + '\n</script>' };
+      break;
+    }
     const next = Object.assign({}, obj);
     if (!next.datePublished) next.datePublished = pub;
     if (!next.dateModified) next.dateModified = mod;
