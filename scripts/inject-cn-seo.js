@@ -144,6 +144,16 @@ function injectFiling(html) {
 // 生成器产出的页面（country/*、部分 services/*）已有该块；手写页缺。
 // 这里的补法：取本页 FAQ 中与页面主题最相关的一条问答，原样前置到 H1 之后 —— 不新增事实。
 const ANSWER_START = '<!-- cn-seo:answer:start -->';
+
+/* 每页速答的人工指定:某些页标题里并列多个主题(如 VAT/EPR/商标/汇款),
+   bigram 相似度会挑到不相关的那条。这里按页面路径指定用哪条问答。 */
+let ANSWER_OVERRIDES = {};
+try {
+  const f = path.join(__dirname, 'answer-overrides.json');
+  if (fs.existsSync(f)) ANSWER_OVERRIDES = JSON.parse(fs.readFileSync(f, 'utf8'));
+} catch (e) {
+  console.error('⚠ answer-overrides.json 解析失败: ' + e.message);
+}
 const ANSWER_END = '<!-- cn-seo:answer:end -->';
 
 function stripInjectedAnswer(html) {
@@ -215,7 +225,7 @@ function pickFaq(html) {
   return bestScore > 0 ? best : list[0];
 }
 
-function injectAnswer(html) {
+function injectAnswer(html, rel) {
   // 重跑友好：先摘掉上次注入的块，再按当前位置重建
   const stripped = stripInjectedAnswer(html);
   html = stripped.html;
@@ -224,7 +234,14 @@ function injectAnswer(html) {
   // 允许「速答」「速答：」「速答:」三种写法，避免手写页被重复插入。
   if (/>速答[:：]?</.test(html)) return { html, changed: stripped.removed === 0 ? 0 : -1 };
 
-  const faq = pickFaq(html);
+  let faq = pickFaq(html);
+  const want = rel && ANSWER_OVERRIDES[rel.replace(/\\/g, '/')];
+  if (want) {
+    const list = faqList(html);
+    const hit = list.find(function (f) { return f.q.indexOf(want) !== -1; });
+    if (hit) faq = hit;
+    else console.error('⚠ 速答覆盖未命中: ' + rel + ' → ' + want);
+  }
   if (!faq) return { html, changed: 0 };
 
   // 过长则截到句子边界
@@ -309,7 +326,7 @@ for (const abs of files) {
   if (r2.changed) stat.filing++;
 
   // 4) 速答
-  const r3 = injectAnswer(html);
+  const r3 = injectAnswer(html, rel);
   html = r3.html;
   if (r3.changed > 0) stat.answer++;
 
