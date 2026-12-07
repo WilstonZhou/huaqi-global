@@ -1,0 +1,4 @@
+{
+  "_comment": "每页速答的人工指定。键为相对仓库根的页面路径,值为该页 FAQ 问题里的唯一片段。仅用于标题并列多主题、bigram 自动选答会挑错的页面。",
+  "knowledge/cross-border-compliance.html": "境外汇款超过 5,000 元人民币"
+}
