@@ -2,12 +2,15 @@
 // 用法: const lib = require('./site-lib'); lib.buildPage({...})
 'use strict';
 
+var BRAND = require('./brand');
+
 var ORG = {
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://hq10000.com/#organization",
-  "name": "华企环球（深圳）国际咨询有限公司",
-  "alternateName": "华企环球国际咨询",
+  "name": BRAND.name,
+  "legalName": BRAND.legal,
+  "alternateName": BRAND.orgAlternateName.slice(),
   "url": "https://hq10000.com/",
   "sameAs": [
     "https://www.qcc.com/firm/95df37261237d7349c1220650e4a6e79.html"
@@ -50,7 +53,7 @@ function breadcrumbSchema(items) {
 function headerHtml(p) {
   return '<header class="site-header" id="site-header">\n' +
     '<div class="container">\n' +
-    '  <a href="/" class="brand"><div class="brand-logo">华</div><div class="brand-text">华企环球<small>HUAQI GLOBAL</small></div></a>\n' +
+    '  <a href="/" class="brand"><div class="brand-logo">华</div><div class="brand-text">' + BRAND.logoMain + '<small>' + BRAND.logoSub + '</small></div></a>\n' +
     '  <nav class="nav-menu" id="navMenu">\n' +
     '    <div class="nav-item"><a class="nav-link" href="/">首页</a></div>\n' +
     '    <div class="nav-item"><a class="nav-link" href="' + p + 'services">服务</a><div class="nav-dropdown nav-dropdown-wide">\n' +
@@ -84,7 +87,7 @@ function footerHtml(p) {
     '<div class="container">\n' +
     '  <div class="footer-grid">\n' +
     '    <div class="footer-brand">\n' +
-    '      <a href="/" class="brand"><div class="brand-logo">华</div><div class="brand-text c-white">华企环球<small class="c-white-50">HUAQI GLOBAL</small></div></a>\n' +
+    '      <a href="/" class="brand"><div class="brand-logo">华</div><div class="brand-text c-white">' + BRAND.logoMain + '<small class="c-white-50">' + BRAND.logoSub + '</small></div></a>\n' +
     '      <p>华企环球（深圳）国际咨询有限公司<br>华企环球团队自 2018 年起从事企业出海服务；现运营主体成立于 2023 年 11 月。总部深圳,业务涉及深圳、广州、北京、上海、香港、新加坡、马来西亚、美国、英国、越南、泰国等,<strong class="c-gold">300+ 专业人员（含集团及合作网络）</strong>,马来西亚 SSM 持牌公司秘书机构。全球 60 多个国家/地区均可办理,团队累计服务超 10 万+ 企业用户。</p>\n' +
     '      <p>📞 186-1090-2181<br>✉️ contact@hq10000.com<br>📍 深圳市龙华区民治街道上芬社区龙胜路与景龙建设路交汇处融创智汇大厦A座1422</p>\n' +
     '      <div class="footer-divider">\n' +
@@ -160,7 +163,7 @@ function buildPage(opt) {
   var ogUrl = opt.canonical || 'https://hq10000.com/';
   var ogImage = opt.ogImage || 'https://hq10000.com/assets/images/hero-banner.jpg';
   var og = ['<meta property="og:type" content="' + ogType + '">',
-    '<meta property="og:site_name" content="华企环球">',
+    '<meta property="og:site_name" content="' + BRAND.name + '">',
     '<meta property="og:locale" content="zh_CN">',
     '<meta property="og:title" content="' + ogTitle + '">',
     '<meta property="og:description" content="' + ogDesc + '">',
