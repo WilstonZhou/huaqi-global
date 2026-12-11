@@ -26,6 +26,17 @@ var GROUPS = [
     ]
   },
   {
+    key: 'license',
+    title: '行业准入与牌照',
+    en: 'LICENSING & MARKET ACCESS',
+    desc: '公司注册只解决「能不能设」,牌照解决「能不能做」:按市场对应发牌部门与行业准入。',
+    items: [
+      { slug: 'license', name: '许可证与资质代办', desc: '先判断业务是否属受规管行业:餐饮、酒类、教育、旅游、放贷、汇款兑换等高危行业逐项拆解。' },
+      { slug: 'hk-license', name: '香港经营牌照', desc: '食物业牌照、酒牌、教育牌照、旅行社、放债人、金钱服务经营者(MSO)按发牌部门对应办理。' },
+      { slug: 'us-license', name: '美国经营许可', desc: 'EIN、州与市郡营业执照、销售税许可与行业牌照,含外州资格登记与合规日历。' }
+    ]
+  },
+  {
     key: 'finance',
     title: '开户与财税',
     en: 'BANKING & TAX',
