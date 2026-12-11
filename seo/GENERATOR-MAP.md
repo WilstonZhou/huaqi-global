@@ -14,6 +14,7 @@
 | `scripts/generate-service-pages.js` | `services/` 18 页 | 数据源 `scripts/data-services.js`(apostille、company-liquidation、eu-trademark、hk-audit、hk-bank-account、hk-tax-filing、offshore、patent、patent-search、pct-patent、sg-bank-account、trademark、trademark-renewal、trademark-transfer、us-bank-account、us-inc、us-llc、vat) |
 | `scripts/generate-more-pages.js` | `cases.html`、`knowledge/index.html`、`news/index.html`、`services/fees.html` | |
 | `scripts/generate-tools.js` | `tools/cost-calculator.html` | |
+| `scripts/generate-city-pages.js` | `city/index.html` + `city/{yiwu,dongguan,xiamen,ningbo}.html`(5) | 数据源 `scripts/data-cities.js`;城市长尾页,口径约束:不写未核验的统计数字(产值/出口额/企业数) |
 | `scripts/generate-country-service-pages.js` | `country/{cc}/{service}.html`(5:us/tax、us/annual-review、us/audit、sg/audit、hk/annual-review) | 数据源 `scripts/data-country-services.js`;按「关键词需求 × 情报存量 × 硬事实数量」门槛开页,不铺量 |
 | `scripts/generate-identity-pages.js` | `solutions/identity-planning/{hk,sg,ae}.html`(3) | 数据源 `scripts/data-identity-pages.js`;Hub 仍由 `generate-solutions.js` 产出 |
 | `scripts/generate-news.js` | `news/<slug>.html`(4 篇政策解读) | 数据源 `scripts/data-news.js`;可选 `questionSection` / `pathComparison` 段落,手工加表格必须回填数据源 |
