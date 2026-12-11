@@ -55,7 +55,7 @@ var BRAND = {
     'knowledge/hk-zero-declaration-fix.html': '香港公司零申报被查怎么办?补账补税顺序',
     'knowledge/hk-bank-selection.html': '香港公司开户选哪家银行:三类账户对比',
     'knowledge/my-registration-conditions.html': '马来西亚公司注册条件:董事、秘书与资本',
-    'knowledge/overseas-bank-account-guide.html': '海外银行开户 | 汇丰/星展/华侨·远程开户',
+    'knowledge/overseas-bank-account-guide.html': '海外银行开户指南 | 材料、周期与银行怎么选',
     'services/company-registration.html': '海外公司注册 | 新加坡/香港/马来/美国·SSM持牌',
     'services/bank-account.html': '海外银行开户 | 汇丰/星展/华侨·远程开户',
     'knowledge/singapore-registration-guide.html': '2026 新加坡公司注册指南 | Pte Ltd 与独资企业',
