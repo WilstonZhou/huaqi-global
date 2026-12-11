@@ -19,6 +19,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const BRAND = require('./brand');
 
 const ROOT = path.resolve(__dirname, '..');
 const DRY = process.argv.includes('--dry-run');
@@ -35,12 +36,9 @@ const NODE = [
   '  "@type": "WebSite",',
   '  "@id": "' + WEBSITE_ID + '",',
   '  "url": "https://hq10000.com/",',
-  '  "name": "华企环球",',
+  '  "name": "' + BRAND.name + '",',
   '  "alternateName": [',
-  '    "华企环球国际咨询",',
-  '    "Huaqi Global",',
-  '    "hq10000.com"',
-  '  ],',
+  BRAND.siteAlternateName.map(n => '    "' + n + '"').join(',\n') + ',',
   '  "description": "华企环球团队自 2018 年起从事企业出海服务；现运营主体成立于 2023 年 11 月,总部深圳,业务覆盖全球60多个国家及地区。提供海外公司注册、银行开户、年审审计、税务规划等一站式出海服务。",',
   '  "inLanguage": "zh-CN",',
   '  "publisher": { "@id": "' + ORG_ID + '" }',

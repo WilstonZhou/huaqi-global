@@ -30,6 +30,7 @@
 
 - `scripts/site-lib.js` — 布局:buildPage / header / footer / 面包屑 / FAQ / JSON-LD 辅助
 - 数据:`scripts/data-services.js`、`data-countries.js`、`data-country-services.js`(国家×服务子页)
+- 品牌:`scripts/brand.js` — 品牌主标/中文名/英文名/域名/法定主体/`alternateName`/页脚版权/超宽 title 覆盖表,template 与 postprocess 一律 require 它,禁止再硬编码品牌串
 - 前端:`assets/js/data.js`(**stats / nav / FAQ 由 JS 渲染**)、`assets/js/main.js`
 - 辅助脚本:`scripts/baidu-push.js`、`inject-faq-schema.js`、`inject-analytics.js`、`inject-official-domain.js`、`update-sitemap-lastmod.js`
   - `inject-analytics.js` — 全站补 Vercel Web Analytics / Speed Insights 脚本(幂等)。生成器会重建 `<head>`,重跑后统计脚本会丢;已纳入 `postprocess-all.js` 链尾。
@@ -48,6 +49,7 @@
   - `scripts/inject-datemodified.js` — 全页补 `WebPage` 节点的 `datePublished`/`dateModified`(日期取自该文件 git 提交日期)。**顺序敏感:必须在 `prerender-home.js` 之后、`update-sitemap-lastmod.js` 之前运行**,否则 `prerender-home` 会覆盖首页的注入结果。
   - `scripts/inject-sameas.js` — 全页 `Organization` 补 `sameAs`(外部权威档案地址)。清单在 `scripts/same-as.json` 的 `profiles`,每条必须带 `verified` 日期(人工核实),**禁止猜测或填入未认领页面**;与生成器解耦,不触发 dateModified 刷新。加一条只需往 JSON 追加 `{label,url,verified}` 再跑脚本。
   - `scripts/inject-static-contact.js` — 把页脚手机号文本包成 `tel:+8618610902181` 静态链接、统一历史 `tel:` 格式,并补企业微信客服静态入口(`work.weixin.qq.com` 客服链接)。作用:JS 加载失败或被拦截时,页脚仍保留电话与企微两条咨询通道(浮动栏/移动端 CTA 由 `main.js` 动态渲染);以 `class="footer-tel"` / `class="footer-wecom"` 幂等,已有静态企微入口的页面(如 `contact.html`)不重复添加,已纳入 `postprocess-all.js`。
+  - `scripts/postprocess-brand.js` — 品牌口径归一:全站 `title` 尾部统一为 `| HQ10000华企环球`、`og:site_name`/`og:title`、JSON-LD 的 `Organization`(`name`/`legalName`/`alternateName`)与 `WebSite`、H1 去 emoji、废弃写法替换。品牌唯一数据源是 `scripts/brand.js`,规范见 `website-ops/projects/hq10000/BRAND.md`。幂等,已固化到 `postprocess-all.js` 链尾(在 `update-sitemap-lastmod.js` 之前)。
   - `scripts/inject-visible-date.js` — 页脚可见「本页面更新于 YYYY-MM-DD」,日期由 `<time datetime>` 承载而非纯文本。日期**不另发明**,取该页 JSON-LD 的内容级节点(`Article` 等)`dateModified`,无则回退 `WebPage`,保证可见层与 schema 完全一致;跳过 404 页。**顺序敏感:必须在 `inject-datemodified.js` 与 `prerender-home.js` 之后运行**(要先读到 dateModified,且不能被首页预渲染覆盖)。
   - `scripts/prerender-faq.js` — 把 JS 渲染的 FAQ(`#faqList` 空容器)预渲染进静态 HTML,并补 `FAQPage`;`--check` 可挂提交前检查。不执行 JS 的百度/中文 AI 爬虫看不到运行时填充的问答
   - `scripts/inject-website-node.js` — 为未定义站点的页面补 `WebSite` 节点(`@id` 为 `https://hq10000.com/#website`,publisher 指向 Organization),消除 `isPartOf` 的悬空引用。**不输出 `potentialAction` / `SearchAction`** —— 站内无真实搜索页或接口,虚构搜索入口属禁止项。已有该节点的页面跳过(幂等)。
