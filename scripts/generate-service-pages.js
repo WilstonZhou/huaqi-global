@@ -20,6 +20,10 @@ function write(file, content) {
 //       目标是让每个服务页都有 4 条以上来自正文的内链,而不是只靠页脚一条。
 // 延伸阅读:服务页 → 知识文章的静态内链(按 slug 配置,避免每次手改 HTML)
 var READING = {
+  'hk-tax-filing': [
+    { t: '利得税两级制:8.25% 谁能用', d: '关联实体名额、控制判定与 2025/26 到期日', l: '/news/hk-two-tiered-profits-tax-2026' },
+    { t: '香港离岸豁免的举证清单', d: '被拒常见原因与按业务类型的材料矩阵', l: '/news/hk-offshore-claim-2026' }
+  ],
   'hk-bank-account': [
     { t: '香港开户选哪家银行', d: '大行/中小行/数字账户的口径对比', l: '/knowledge/hk-bank-selection' },
     { t: '香港公司开户全流程', d: '从预约到激活的六个环节', l: '/knowledge/hk-bank-process' },
