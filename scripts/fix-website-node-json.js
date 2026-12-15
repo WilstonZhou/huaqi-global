@@ -74,9 +74,24 @@ for (const file of walk(ROOT, []).sort()) {
     const trail = (body.match(/\s*$/) || [''])[0];
     return '<script' + attrs + '>' + lead + canonicalBlock() + trail + '</script>';
   });
-  if (changed) {
+  // 去重:同一 @id 的 WebSite 块只留第一个(注入脚本在坏块上重复注入会留下多份)
+  let deduped = 0;
+  const seenWebsite = new Set();
+  html = html.replace(BLOCK_RE, (m, attrs, body) => {
+    try {
+      const data = JSON.parse(body);
+      if (data && data['@type'] === 'WebSite') {
+        const id = data['@id'] || 'website';
+        if (seenWebsite.has(id)) { deduped++; return ''; }
+        seenWebsite.add(id);
+      }
+    } catch (e) { /* 已处理过,不会到这里 */ }
+    return m;
+  });
+
+  if (changed || deduped) {
     if (!DRY) fs.writeFileSync(file, html, 'utf8');
-    fixed.push(path.relative(ROOT, file) + ' ×' + changed);
+    fixed.push(path.relative(ROOT, file) + ' ×' + changed + (deduped ? '(+去重 ' + deduped + ')' : ''));
   }
 }
 

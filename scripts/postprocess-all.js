@@ -34,7 +34,8 @@ const STEPS = [
   'scripts/inject-static-contact.js', // 页脚手机号 tel: 静态兜底（不依赖 main.js）
   'scripts/inject-official-domain.js', // 页脚唯一官网声明（链接 /official 核验）
   'scripts/postprocess-brand.js',     // 品牌口径归一（title/OG/schema/H1/footer），规范见 BRAND.md
-  'scripts/update-sitemap-lastmod.js'
+  'scripts/update-sitemap-lastmod.js',
+  'scripts/check-json-ld.js',        // 链尾硬校验：JSON-LD 有任何语法错误就非零退出
 ];
 
 for (const step of STEPS) {
