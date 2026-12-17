@@ -1,6 +1,7 @@
 # robots.txt — hq10000.com (华企环球)
 # 大陆市场 + 生成式引擎(AEO/GEO)抓取策略
 # 维护: scripts/ 与 seo/ 目录不对外托管(见 .vercelignore), 此处仅作纵深防御
+# 按 RFC 9309, 具体 UA 组不继承 * 组规则, 故下方每个白名单 UA 组内重复 Disallow /scripts/ 与 /seo/
 
 # ============================================================
 # 通用
@@ -16,34 +17,52 @@ Disallow: /seo/
 # ============================================================
 User-agent: Baiduspider
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Baiduspider-render
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 # 搜狗: 搜狗搜索 + 微信搜一搜 + 腾讯元宝的检索底座
 User-agent: Sogou web spider
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Sogou inst spider
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 # 360 搜索 / 好搜
 User-agent: 360Spider
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: HaosouSpider
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 # 神马搜索(阿里) / 夸克 / UC
 User-agent: YisouSpider
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 # 字节跳动: 头条搜索 + 豆包 / 抖音搜索的检索底座
 User-agent: ToutiaoBot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Bytespider
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 # ============================================================
 # 生成式引擎 / AI 检索(GEO)
@@ -51,48 +70,78 @@ Allow: /
 # ============================================================
 User-agent: GPTBot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Applebot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: meta-externalagent
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: CCBot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 User-agent: Diffbot
 Allow: /
+Disallow: /scripts/
+Disallow: /seo/
 
 # ============================================================
 # 屏蔽 —— 只消耗带宽与抓取预算、不带来流量
