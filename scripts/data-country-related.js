@@ -58,6 +58,8 @@ module.exports = {
   my: {
     lead: '马来西亚的 SSM 监管与本地董事要求,决定了落地节奏。',
     items: [
+      { l: '/knowledge/my-registration-conditions', t: '马来西亚公司注册条件', d: 'Sdn Bhd 的董事、持牌秘书、注册资本与外资准入硬性门槛。' },
+      { l: '/knowledge/my-annual-review-audit', t: '马来西亚公司年审与审计豁免', d: 'SSM 周年申报 30 天与财报 7 个月的时间表、审计豁免条件。' },
       { l: '/knowledge/registration-cost-comparison', t: '各国注册费用与周期对比', d: '马来与其他东盟市场的成本与周期对照。' },
       { l: '/knowledge/cross-border-compliance', t: '跨境电商合规全方案', d: 'VAT、EPR、认证与商标的组合顺序。' },
       { l: '/knowledge/overseas-bank-account-guide', t: '海外银行开户指南', d: '马来账户的开户材料与银行选择。' }
