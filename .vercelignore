@@ -21,3 +21,8 @@ SOUL.md
 USER.md
 .vscode/
 .idea/
+
+# 构建依赖与包清单（不对外公开）
+package.json
+package-lock.json
+node_modules/

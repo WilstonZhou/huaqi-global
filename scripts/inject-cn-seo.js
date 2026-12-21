@@ -261,9 +261,10 @@ function injectAnswer(html, rel) {
     '</div></div></section>\n' +
     ANSWER_END;
 
-  const MAIN = '<main id="main-content">';
-  const mi = html.indexOf(MAIN);
-  if (mi < 0) return { html, changed: 0 };
+  // 用正则匹配 main 开标签：允许 template 给 <main> 追加属性（如站内搜索的 data-pagefind-*）
+  const mainMatch = html.match(/<main\b[^>]*\bid="main-content"[^>]*>/);
+  if (!mainMatch) return { html, changed: 0 };
+  const mi = mainMatch.index;
 
   // 放在首个 </section>（页面 hero）之后 —— 保证 H1 仍是正文第一个标题
   const secEnd = html.indexOf('</section>', mi);
@@ -271,7 +272,7 @@ function injectAnswer(html, rel) {
   if (secEnd >= 0 && secEnd - mi < 4000) {
     at = secEnd + '</section>'.length;
   } else {
-    at = mi + MAIN.length;
+    at = mi + mainMatch[0].length;
   }
   html = html.slice(0, at) + '\n' + block + html.slice(at);
   return { html, changed: 1 };

@@ -1,0 +1,13 @@
+{
+  "name": "hq10000-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "hq10000.com 静态站点（Vercel 直接托管，无前端构建；脚本仅用于站内搜索索引生成）",
+  "scripts": {
+    "search:index": "node scripts/build-search-index.js",
+    "build": "node scripts/build-search-index.js"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0"
+  }
+}
