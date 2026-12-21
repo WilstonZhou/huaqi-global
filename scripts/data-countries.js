@@ -159,6 +159,7 @@ module.exports = [
     ],
     article: null,
     related: [
+      { t: '马来西亚清真认证', d: 'JAKIM 国际制造认证 · FHCB 路径', l: '../services/my-halal' },
       { t: '马来西亚公司开户', d: 'Maybank / CIMB / Public Bank', l: '../services/bank-account' },
       { t: '马来西亚公司年审', d: 'SSM 年度申报 + 秘书服务', l: '../services/annual-review' },
       { t: '马来西亚公司审计', d: '法定审计 + 税务申报', l: '../services/audit' },

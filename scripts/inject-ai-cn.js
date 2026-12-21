@@ -33,6 +33,7 @@ const SOURCE_END = '<!-- ai-cn:source:end -->';
 const ACRA = { name: 'ACRA（新加坡会计与企业管制局）', url: 'https://www.acra.gov.sg/' };
 const IRAS = { name: 'IRAS（新加坡税务局）', url: 'https://www.iras.gov.sg/' };
 const SSM = { name: 'SSM（马来西亚公司委员会）', url: 'https://www.ssm.com.my/' };
+const JAKIM = { name: 'JAKIM（马来西亚伊斯兰发展局·清真管理司）', url: 'https://www.halal.gov.my/' };
 const DBD = { name: 'DBD（泰国商业发展厅）', url: 'https://www.dbd.go.th/' };
 const CR = { name: '香港公司注册处', url: 'https://www.cr.gov.hk/' };
 const IRD = { name: '香港税务局', url: 'https://www.ird.gov.hk/' };
@@ -116,7 +117,8 @@ const SOURCES = {
   'country/us/annual-review': [IRS],
   'country/us/audit': [AICPA],
   'country/us/tax': [IRS],
-  'country/sg/audit': [ACRA, ISCA]
+  'country/sg/audit': [ACRA, ISCA],
+  'services/my-halal': [JAKIM]
 };
 
 const PAGE_TYPES = ['WebPage', 'CollectionPage', 'AboutPage', 'ContactPage', 'ProfilePage'];
