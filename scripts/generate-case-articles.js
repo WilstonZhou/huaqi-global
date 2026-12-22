@@ -4,6 +4,7 @@
 var fs = require('fs');
 var path = require('path');
 var lib = require('./site-lib');
+var gitDate = require('./git-date');
 
 var ROOT = path.join(__dirname, '..');
 function write(file, content) {
@@ -80,7 +81,7 @@ function articlePage(opt) {
         "inLanguage": "zh-CN",
         "mainEntityOfPage": "https://hq10000.com/knowledge/" + opt.slug,
         "datePublished": publishDate,
-        "dateModified": TODAY,
+        "dateModified": gitDate.lastCommitDate('knowledge/' + opt.slug + '.html') || TODAY,
         "author": { "@type": "Organization", "name": "华企环球", "url": "https://hq10000.com" },
         "publisher": { "@id": "https://hq10000.com/#organization" }
       },

@@ -12,11 +12,23 @@
 const fs = require('fs');
 const path = require('path');
 const lib = require('./site-lib');
+const gitDate = require('./git-date');
 
 const ROOT = path.join(__dirname, '..');
 const P = '../';
 const CANONICAL = 'https://hq10000.com/official';
 const TODAY = new Date().toISOString().slice(0, 10);
+
+// 重跑生成器不应改写本页首次发布日期:已有 official.html 沿用其 datePublished。
+function existingDatePublished() {
+  try {
+    const html = fs.readFileSync(path.join(ROOT, 'official.html'), 'utf8');
+    const m = html.match(/"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})"/);
+    return m ? m[1] : '';
+  } catch (e) {
+    return '';
+  }
+}
 
 const FACTS = [
   ['公司全称', '华企环球（深圳）国际咨询有限公司'],
@@ -162,8 +174,8 @@ const html = lib.buildPage({
       inLanguage: 'zh-CN',
       isPartOf: { '@id': 'https://hq10000.com/#website' },
       about: { '@id': 'https://hq10000.com/#organization' },
-      datePublished: TODAY,
-      dateModified: TODAY
+      datePublished: existingDatePublished() || TODAY,
+      dateModified: gitDate.lastCommitDate('official.html') || TODAY
     }
   ],
   body: body
