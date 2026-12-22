@@ -88,6 +88,12 @@ var SIBLINGS = {
     ['trademark-renewal', '海外商标续展', '到期监控与宽展期处理'],
     ['patent', '海外专利申请', '技术与品牌的组合保护']
   ],
+  'my-halal': [
+    ['company-registration', '马来西亚公司注册', 'SSM 持牌秘书 · 申请主体落地'],
+    ['annual-review', '公司年审', 'SSM 年度申报与财报'],
+    ['bank-account', '公司开户', '马来及多地区账户方案'],
+    ['other-services', '跨境合规矩阵', 'VAT / EPR / 产品认证']
+  ],
   'hk-tax-filing': [
     ['hk-audit', '香港公司审计', '法定审计报告与账目整理'],
     ['audit', '公司审计', '多地区审计与财报口径'],

@@ -78,6 +78,7 @@ var GROUPS = [
     en: 'CERTIFICATION & COMPLIANCE',
     desc: '跨境文书与产品合规,决定订单能不能顺利交付。',
     items: [
+      { slug: 'my-halal', name: '马来西亚清真认证', desc: 'JAKIM 国际制造认证与 FHCB 路径,含马来申请主体、HAS 体系与审厂准备。' },
       { slug: 'apostille', name: '海牙认证(Apostille)', desc: '公文书加签附加证明书,替代传统领事认证,5-15 个工作日。' },
       { slug: 'other-services', name: '跨境合规全矩阵服务', desc: '13 国 VAT/JCT/RFC、欧盟 EPR 22 项、CE/FDA 等 8 项产品认证。' },
       { slug: 'fees', name: '费用与周期说明', desc: '定制报价模式、费用构成透明、合同锁定不加价,附公开规费参考表。' }
