@@ -53,6 +53,8 @@ var GROUPS = [
       { slug: 'tax-planning', name: '税务规划', desc: 'VAT/EPR、ODI 备案、GST 与所得税规划、转让定价与 37 号文。' },
       { slug: 'bud-fund', name: 'BUD 专项基金', desc: '香港 BUD 专项基金总览:累计 700 万、单项目 80 万、政府 1:3 配对,三条轨道怎么选。' },
       { slug: 'bud-ecommerce', name: 'BUD 电商易申请', desc: '香港 BUD 专项基金电商易:政府 1:3 配对、单项目 80 万港元上限,从资格预判到审计衔接。' },
+      { slug: 'bud-general', name: 'BUD 一般申请', desc: 'BUD 专项基金主力轨道:单宗 80 万、24 个月、50 个经济体,设点/增聘/设备/广告均可报。' },
+      { slug: 'bud-easy', name: 'BUD 申请易', desc: '小额快轨:单宗 15 万、30 个工作日审批、12 个月完成、不设首期、须香港自行执行。' },
       { slug: 'vat', name: 'VAT 注册与 EPR 合规', desc: '欧盟 27 国与英国 VAT 注册申报、OSS/IOSS,包装法/电池法/WEEE。' },
       { slug: 'fund-planning', name: '资金规划', desc: 'VIE / 红筹架构、37 号文登记、ODI/QDII 通道与顶层股权设计。' }
     ]
