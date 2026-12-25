@@ -148,7 +148,7 @@ services.forEach(function (s) {
     }).join('\n') + '\n      </tbody>\n    </table></div>\n    <p class="fs-12 c-text-light mt-16">时限、门槛与审核口径以银行及监管机构最新要求为准;华企环球按季度复核,个案以顾问确认为准。</p>' : '') + '\n  </div>\n</section>';
 
   body += '\n\n<!-- 正文区块 -->\n<section class="section">\n  <div class="container">\n    ' + s.blocks.map(function (b) {
-    return lib.contentBlock(b.h, b.paras || null, b.list || null, !!b.ordered);
+    return lib.contentBlock(b.h, b.paras || null, b.list || null, !!b.ordered, b.h2 ? 2 : 3);
   }).join('\n') + '\n  </div>\n</section>';
 
   body += '\n\n<!-- 关联服务 -->\n<section class="section section-soft">\n  <div class="container">\n    <div class="section-header"><span class="section-eyebrow">RELATED SERVICES</span><h2 class="section-title">相关服务</h2><p class="section-desc">出海是一个组合动作,注册、开户、合规与税务规划配套完成,落地才顺。</p></div>\n    <div class="features-grid">' + s.related.map(function (r) {
