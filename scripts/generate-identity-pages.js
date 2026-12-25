@@ -91,7 +91,7 @@ pages.forEach(function (pg) {
     '    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">' + pg.pageName + '常见问题</h2></div>\n' +
     '    <div>' + lib.faqItems(pg.faqs) + '</div>\n  </div>\n</section>';
 
-  body += '\n\n' + lib.ctaBanner('不确定哪条身份路径适合您?', 'AI 智能匹配 3 分钟出初步方向,或由顾问结合家庭与业务情况一对一评估', p);
+  body += '\n\n' + lib.ctaBanner('不确定哪条身份路径适合您?', '顾问结合家庭与业务情况一对一评估,首次沟通免费', p);
 
   write('solutions/identity-planning/' + pg.slug + '.html', lib.buildPage({
     prefix: p,

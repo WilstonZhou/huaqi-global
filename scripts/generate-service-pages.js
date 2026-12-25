@@ -177,7 +177,7 @@ services.forEach(function (s) {
 
   body += '\n\n<!-- FAQ -->\n<section class="section">\n  <div class="container container-sm">\n    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">' + s.name + '常见问题</h2></div>\n    <div>' + lib.faqItems(s.faqs) + '</div>\n  </div>\n</section>';
 
-  body += '\n\n' + lib.ctaBanner('不确定 ' + s.name + ' 是否适用于您?', 'AI 智能匹配 3 分钟出初步方案,或由顾问一对一确认材料与周期', p);
+  body += '\n\n' + lib.ctaBanner('不确定 ' + s.name + ' 是否适用于您?', '顾问一对一确认材料与周期,首次沟通免费', p);
 
   write('services/' + s.slug + '.html', lib.buildPage({
     prefix: p,

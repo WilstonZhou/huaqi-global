@@ -16,7 +16,7 @@ function write(file, content) {
 }
 
 var p = '../';
-var CTA = ['contact', 'ai-match'];
+var CTA = ['contact'];
 
 /* ---------- 子页 ---------- */
 ['hk', 'us'].forEach(function (key) {

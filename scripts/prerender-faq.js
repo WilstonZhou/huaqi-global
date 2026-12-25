@@ -57,7 +57,7 @@ function withSchema(html) {
 }
 
 let changed = 0;
-const targets = ['contact.html', 'ai-match.html', 'delivery-tracking.html'];
+const targets = ['contact.html', 'delivery-tracking.html'];
 
 for (const rel of targets) {
   const file = path.join(ROOT, rel);
