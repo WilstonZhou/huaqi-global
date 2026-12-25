@@ -834,18 +834,6 @@
       }).join('');
     }
 
-    // 首页 hero 搜索卡片(与 scripts/prerender-home.js 逐字一致)
-    var heroCard = $('#heroSearchCard');
-    if (heroCard) {
-      heroCard.innerHTML =
-        '<h2><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg> 全站搜索 · 搜自己的内容</h2>' +
-        '<p class="hero-search-sub">国家指南 / 服务说明 / 政策解读 / 办理问答,130+ 页一站直达</p>' +
-        '<button type="button" class="hero-search-trigger" data-site-search-open><span class="hero-search-ph">搜:新加坡注册 / 香港年审 / BUD 专项基金</span><span class="hero-search-key">搜索</span></button>' +
-        '<div class="hero-card-cta">' +
-          '<a href="' + relLink('contact.html') + '" class="btn btn-primary btn-sm">找不到?问顾问</a>' +
-          '<a href="' + relLink('search.html') + '" class="btn btn-outline btn-sm">进搜索页</a>' +
-        '</div>';
-    }
 
     // 首页知识中心
     var kbHost = $('#knowledgeGrid');
