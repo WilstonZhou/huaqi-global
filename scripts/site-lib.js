@@ -76,7 +76,7 @@ function headerHtml(p) {
     '  </nav>\n' +
     '  <div class="nav-cta">\n' +
     '    <div class="nav-phone">咨询热线<br><strong>186-1090-2181</strong></div>\n' +
-    '    <a href="' + p + 'ai-match" class="btn btn-gold btn-sm">立即匹配</a>\n' +
+    '    <button type="button" class="btn btn-gold btn-sm" data-site-search-open>搜索</button>\n' +
     '  </div>\n' +
     '  <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>\n' +
     '</div></header>';

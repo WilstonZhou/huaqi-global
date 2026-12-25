@@ -69,7 +69,7 @@
         '<nav class="nav-menu" id="navMenu">' + nav + '</nav>' +
         '<div class="nav-cta">' +
           '<div class="nav-phone">咨询热线<br><strong>' + (c.phone || '') + '</strong></div>' +
-          '<a href="' + relLink('ai-match.html') + '" class="btn btn-gold btn-sm">立即匹配</a>' +
+          '<button type="button" class="btn btn-gold btn-sm" data-site-search-open>搜索</button>' +
         '</div>' +
         '<button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>' +
       '</div>';
@@ -141,7 +141,7 @@
     rail.setAttribute('aria-label', '联系华企环球');
     rail.innerHTML =
       '<a class="hq-rail-item is-wecom" href="' + WECOM_URL + '" target="_blank" rel="noopener" title="企微客服咨询（秒回）"><span class="ic">' + iconHtml('headphones', '', 21) + '<span class="hq-rail-dot"></span></span><span class="lb">企微客服咨询 <span class="sub">· 秒回</span></span></a>' +
-      '<a class="hq-rail-item" href="' + relLink('ai-match.html') + '" title="AI 智能匹配 · 先帮你判断"><span class="ic">' + iconHtml('robot', '', 21) + '</span><span class="lb">AI 智能匹配 <span class="sub">· 先帮你判断</span></span></a>' +
+      '<a class="hq-rail-item" href="' + relLink('search.html') + '" title="全站搜索 · 站内导航"><span class="ic">' + iconHtml('search', '', 21) + '</span><span class="lb">全站搜索</span></a>' +
       '<a class="hq-rail-item" href="' + relLink('contact.html') + '" title="需求在线提交通道 · 提交完整需求"><span class="ic">' + iconHtml('chat', '', 21) + '</span><span class="lb">需求在线提交通道 <span class="sub">· 提交完整需求</span></span></a>' +
       '<a class="hq-rail-item" href="tel:' + tel + '" title="电话支持 · 紧急/复杂事项"><span class="ic">' + iconHtml('phone', '', 21) + '</span><span class="lb">电话支持 <span class="sub">· 紧急/复杂事项</span></span></a>';
     document.body.appendChild(rail);
@@ -151,7 +151,7 @@
       var bar = el('div', { class: 'mobile-cta-bar', id: 'mobileCtaBar' });
       bar.innerHTML =
         '<a class="btn btn-wecom" href="' + WECOM_URL + '" target="_blank" rel="noopener" title="企微客服咨询 · 秒回">' + iconHtml('headphones', 'inline-icon', 18) + ' 企微</a>' +
-        '<a class="btn btn-primary" href="' + relLink('ai-match.html') + '" title="AI 智能匹配 · 先帮你判断">' + iconHtml('robot', 'inline-icon', 18) + ' AI</a>' +
+        '<a class="btn btn-primary" href="' + relLink('search.html') + '" title="全站搜索 · 站内导航">' + iconHtml('search', 'inline-icon', 18) + ' 搜索</a>' +
         '<a class="btn btn-outline" href="' + relLink('contact.html') + '" title="需求在线提交通道 · 提交完整需求">' + iconHtml('chat', 'inline-icon', 18) + ' 需求</a>' +
         '<a class="btn btn-outline" href="tel:' + tel + '" title="电话支持 · 紧急/复杂事项">' + iconHtml('phone', 'inline-icon', 18) + ' 电话</a>';
       document.body.appendChild(bar);
@@ -834,18 +834,16 @@
       }).join('');
     }
 
-    // 首页 hero AI 卡片
-    var heroCard = $('#heroAICard');
-    if (heroCard && D.aiMatch && D.aiMatch.sampleDialog) {
-      var d = D.aiMatch.sampleDialog;
+    // 首页 hero 搜索卡片(与 scripts/prerender-home.js 逐字一致)
+    var heroCard = $('#heroSearchCard');
+    if (heroCard) {
       heroCard.innerHTML =
-        '<h2>' + iconHtml('🤖', '', 20) + ' AI 企服顾问实时演示</h2>' +
-        (d[0] ? '<div class="ai-bubble">' + d[0].text + '</div>' : '') +
-        (d[1] ? '<div class="ai-bubble user">' + d[1].text + '</div>' : '') +
-        (d[2] ? '<div class="ai-bubble">' + d[2].text + '</div>' : '') +
+        '<h2><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg> 全站搜索 · 搜自己的内容</h2>' +
+        '<p class="hero-search-sub">国家指南 / 服务说明 / 政策解读 / 办理问答,130+ 页一站直达</p>' +
+        '<button type="button" class="hero-search-trigger" data-site-search-open><span class="hero-search-ph">搜:新加坡注册 / 香港年审 / BUD 专项基金</span><span class="hero-search-key">搜索</span></button>' +
         '<div class="hero-card-cta">' +
-          '<a href="' + relLink('ai-match.html') + '" class="btn btn-primary btn-sm">立即体验</a>' +
-          '<a href="' + relLink('contact.html') + '" class="btn btn-outline btn-sm">转人工</a>' +
+          '<a href="' + relLink('contact.html') + '" class="btn btn-primary btn-sm">找不到?问顾问</a>' +
+          '<a href="' + relLink('search.html') + '" class="btn btn-outline btn-sm">进搜索页</a>' +
         '</div>';
     }
 
