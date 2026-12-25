@@ -1220,3 +1220,10 @@ a:focus-visible, button:focus-visible,
   .cred-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
   .cred-meta { padding: 8px 10px 10px; font-size: 12px; }
 }
+
+/* 首页 hero 站内搜索卡片 */
+.hero-search-sub { font-size: 13px; line-height: 1.7; color: var(--c-text-light); margin: -6px 0 14px; }
+.hero-search-trigger { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(0,0,0,.12); background: var(--c-bg-soft, #f8fafc); color: var(--c-text-light); font-size: 14px; cursor: pointer; text-align: left; }
+.hero-search-trigger:hover, .hero-search-trigger:focus-visible { border-color: var(--c-gold); color: var(--c-text); }
+.hero-search-ph { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hero-search-key { flex: none; font-size: 12px; padding: 3px 8px; border-radius: 6px; background: var(--c-primary); color: #fff; }
