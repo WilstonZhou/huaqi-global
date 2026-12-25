@@ -91,11 +91,8 @@
     wrap.appendChild(el('div', 'site-search-empty-title', title));
     wrap.appendChild(el('div', 'site-search-empty-desc', desc));
     var actions = el('div', 'site-search-empty-actions');
-    var ai = el('a', 'is-primary', 'AI 智能匹配方案');
-    ai.href = '/ai-match';
-    var contact = el('a', '', '联系顾问');
+    var contact = el('a', 'is-primary', '联系顾问');
     contact.href = '/contact';
-    actions.appendChild(ai);
     actions.appendChild(contact);
     wrap.appendChild(actions);
     return wrap;
@@ -170,7 +167,7 @@
           emptyBox.innerHTML = '';
           emptyBox.appendChild(buildEmptyState(
             '未找到「' + q + '」的相关内容',
-            '试试上方热门搜索词或更短的关键词，也可以让 AI 智能匹配帮你梳理需求，或直接联系顾问。'
+            '试试上方热门搜索词或更短的关键词，也可以或直接联系顾问。'
           ));
         }
         showHot(true);
@@ -260,7 +257,7 @@
       }).catch(function () {
         if (my !== token) return;
         resultsBox.innerHTML = '';
-        resultsBox.appendChild(buildEmptyState('搜索暂不可用', '索引加载失败，请稍后重试，或直接使用 AI 智能匹配 / 联系顾问。'));
+        resultsBox.appendChild(buildEmptyState('搜索暂不可用', '索引加载失败，请稍后重试，或直接联系顾问。'));
       });
     }
 
@@ -444,7 +441,7 @@
         if (!state.results.length) {
           if (status) status.textContent = '找到 0 条与「' + q + '」相关的结果';
           if (hotBox) hotBox.hidden = false;
-          showEmptyState('未找到「' + q + '」的相关内容', '试试上方热门搜索词、更短的关键词或切换分类；也可以让 AI 智能匹配帮你梳理需求，或直接联系顾问。');
+          showEmptyState('未找到「' + q + '」的相关内容', '试试上方热门搜索词、更短的关键词或切换分类；也可以或直接联系顾问。');
           return;
         }
         if (status) {
@@ -455,7 +452,7 @@
       }).catch(function () {
         if (my !== state.token) return;
         if (status) status.textContent = '搜索暂不可用';
-        showEmptyState('搜索暂不可用', '索引加载失败，请稍后重试，或直接使用 AI 智能匹配 / 联系顾问。');
+        showEmptyState('搜索暂不可用', '索引加载失败，请稍后重试，或直接联系顾问。');
       });
     }
 

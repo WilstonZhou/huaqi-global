@@ -23,7 +23,7 @@
 
 ## 二、手写页(直接改 HTML)
 
-- 根目录 7 个:`index.html`、`about.html`、`ai-match.html`、`contact.html`、`delivery-tracking.html`、`global-network.html`、`404.html`
+- 根目录 6 个:`index.html`、`about.html`、`contact.html`、`delivery-tracking.html`、`global-network.html`、`404.html`(`/ai-match` 已下线,`vercel.json` 301 到 `/contact`)
 - `services/` 8 个:`company-registration`、`bank-account`、`annual-review`、`audit`、`company-deregistration`、`fund-planning`、`tax-planning`、`other-services`
 - `knowledge/` 3 篇旧稿(静态快照,无生成器):`singapore-registration-guide`、`us-company-tax-policy`、`cross-border-compliance`
 

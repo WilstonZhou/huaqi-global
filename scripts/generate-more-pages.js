@@ -129,7 +129,7 @@ function write(file, content) {
   body += lib.hubSections(hubs.news.sections);
   body += '\n\n<!-- FAQ -->\n<section class="section section-soft">\n  <div class="container container-sm">\n    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">政策与合规常见问题</h2></div>\n    <div>' + lib.faqItems(hubs.news.faqs) + '</div>\n  </div>\n</section>';
   body += '\n\n<!-- 订阅 -->\n<section class="section">\n  <div class="container container-sm">\n    <div class="info-card p-24"><h3>想第一时间获取政策更新?</h3><p class="mb-12">添加企业微信 186-1090-2181,顾问将为您推送与业务相关的政策变化提醒。</p><a class="btn btn-gold" href="' + p + 'contact">联系顾问</a></div>\n  </div>\n</section>';
-  body += '\n\n' + lib.ctaBanner('政策看不懂?让顾问帮您判断影响', 'AI 匹配 + 顾问解读,把政策变化翻译成您的行动清单', p);
+  body += '\n\n' + lib.ctaBanner('政策看不懂?让顾问帮您判断影响', '顾问解读,把政策变化翻译成您的行动清单', p);
   write('news/index.html', lib.buildPage({
     prefix: p,
     canonical: 'https://hq10000.com/news',
@@ -201,7 +201,7 @@ function write(file, content) {
       return '<a class="feature-card" href="' + p + 'country/' + c.slug + '" style="text-decoration:none;"><div class="feature-icon">' + c.flag + '</div><div class="feature-title">' + c.name + '公司注册指南</div><div class="feature-desc">' + c.regulator + ' · ' + c.type + '</div></a>';
     }).join('\n') + '</div>\n  </div>\n</section>';
   body += '\n\n<!-- FAQ -->\n<section class="section">\n  <div class="container container-sm">\n    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">知识中心常见问题</h2></div>\n    <div>' + lib.faqItems(hubs.knowledge.faqs) + '</div>\n  </div>\n</section>';
-  body += '\n\n<!-- 内容范围说明 -->\n<section class="section">\n  <div class="container container-sm">\n    <p class="section-desc" style="text-align:left;">目前覆盖 11 个热门市场的独立指南,以及税务与合规、资本架构(ODI/VIE/红筹)、身份与资产规划(如马来西亚第二家园、留学移民等)等主题。没找到对应问题,可用 AI 智能匹配 3 分钟生成初步方案,或直接联系顾问。</p>\n  </div>\n</section>';
+  body += '\n\n<!-- 内容范围说明 -->\n<section class="section">\n  <div class="container container-sm">\n    <p class="section-desc" style="text-align:left;">目前覆盖 11 个热门市场的独立指南,以及税务与合规、资本架构(ODI/VIE/红筹)、身份与资产规划(如马来西亚第二家园、留学移民等)等主题。没找到对应问题,可直接联系顾问。</p>\n  </div>\n</section>';
   body += '\n\n' + lib.ctaBanner('没找到您关心的问题?', '告诉 AI 您的出海需求,3 分钟生成方案参考', p);
   write('knowledge/index.html', lib.buildPage({
     prefix: p,
@@ -263,7 +263,7 @@ var FEES_FAQ;
   body += '\n\n<!-- FAQ -->\n<section class="section">\n  <div class="container container-sm">\n    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">费用常见问题</h2></div>\n    <div>' + lib.faqItems(FEES_FAQ = [
     { q: '海外公司注册大概要多少钱', a: '没有统一总价,通常按四层拆:政府规费 + 法定服务(地址/秘书) + 第三方费用(公证/翻译/见证) + 年度维护(年审/审计/报税)。注册费只是一次性支出,三年总成本才可比;具体金额取决于国家、公司类型、注册资本与服务范围,以书面报价为准。' },
     { q: '为什么不直接标价?', a: '注册费用受国家、公司类型、注册资本、挂名董事/地址/秘书配套等因素影响,标准化标价无法覆盖真实需求。华企环球采用定制报价,签约前即可获取书面费用明细,反而更透明。' },
-    { q: '如何获取报价?', a: '通过 AI 智能匹配提交需求(3 分钟生成方案参考)或联系顾问,顾问将在 1 个工作日内出具书面报价单,列明政府规费、服务费与第三方费用。' },
+    { q: '如何获取报价?', a: '联系顾问,顾问将在 1 个工作日内出具书面报价单,列明政府规费、服务费与第三方费用。' },
     { q: '报价后还会不会加价?', a: '不会。所有费用与周期写入合同,办理过程中绝不加价;因我方原因未完成的服务按合同约定退款。' },
     { q: '政府规费是代缴吗?票据齐全吗?', a: '是。政府规费由我们代缴并保留官方收据/电子凭证,随交付文件一并归档至您的交付追踪页。' }
   ]) + '</div>\n  </div>\n</section>';
@@ -274,7 +274,7 @@ var FEES_FAQ;
       feesDeep.sections.map(function (s) { return lib.contentBlock(s.h, s.paras || null, s.list || null); }).join('\n') +
       '\n  </div>\n</section>';
   }
-  body += '\n\n' + lib.ctaBanner('获取您的专属报价方案', 'AI 匹配 + 顾问报价,费用周期一目了然', p);
+  body += '\n\n' + lib.ctaBanner('获取您的专属报价方案', '顾问报价,费用周期一目了然', p);
   write('services/fees.html', lib.buildPage({
     prefix: p,
     canonical: 'https://hq10000.com/services/fees',

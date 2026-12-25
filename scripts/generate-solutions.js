@@ -271,7 +271,7 @@ solutions.forEach(function (s) {
       }).join('\n') + '\n  </div>\n</section>';
   }
   body += '\n\n<!-- FAQ -->\n<section class="section section-soft">\n  <div class="container container-sm">\n    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">常见问题</h2></div>\n    <div>' + lib.faqItems(s.faqs) + '</div>\n  </div>\n</section>';
-  body += '\n\n' + lib.ctaBanner('聊聊您的具体场景', 'AI 匹配 + 顾问解读,把需求变成可执行的出海方案', p);
+  body += '\n\n' + lib.ctaBanner('聊聊您的具体场景', '顾问解读 + 定制方案,把需求变成可执行的出海方案', p);
   write('solutions/' + s.slug + '.html', lib.buildPage({
     prefix: p,
     canonical: 'https://hq10000.com/solutions/' + s.slug,

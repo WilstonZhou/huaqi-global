@@ -116,7 +116,6 @@
           '<div class="footer-col"><h4>关于</h4>' +
             '<a href="' + relLink('about.html') + '">公司简介</a>' +
             '<a href="' + relLink('global-network.html') + '">全球网络</a>' +
-            '<a href="' + relLink('ai-match.html') + '">AI 智能匹配</a>' +
             '<a href="' + relLink('delivery-tracking.html') + '">交付追踪</a>' +
             '<a href="' + relLink('contact.html') + '">联系我们</a>' +
           '</div>' +
@@ -374,8 +373,8 @@
 
       var prefill = {
         service: match.services.length > 1 ? 'multiple' : (match.services[0] ? match.services[0].id : ''),
-        aiNeed: 'AI 匹配：' + summary,
-        message: '我在 AI 智能匹配里描述：' + history.join('；')
+        aiNeed: '需求：' + summary,
+        message: '我在需求里描述：' + history.join('；')
       };
 
       var cta = el('div', { class: 'ai-msg ai ai-lead-cta' });
@@ -640,7 +639,7 @@
     return box;
   }
 
-  // 把 AI 智能匹配的结果预填到联系页表单。
+  // 把 站内搜索的结果预填到联系页表单。
   function applyAiPrefill() {
     var form = $('#contactForm');
     if (!form) return;

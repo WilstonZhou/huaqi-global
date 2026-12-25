@@ -11,7 +11,7 @@
  *        <head> 内 category / summary meta 与 category filter
  *        header / footer / 面包屑 / CTA / 相关推荐区块 data-pagefind-ignore
  *   3) 首页「知识中心」板块标题旁追加弱化文案「找不到想要的内容？全站搜索 →」
- *   4) 工具类页面（AI 智能匹配、交付追踪、成本速查）补充功能描述文本
+ *   4) 工具类页面（站内搜索、交付追踪、成本速查）补充功能描述文本
  *
  * 不索引的页面：404.html、search.html（只注入入口与弹层，不打 pagefind 标记）。
  *
@@ -78,7 +78,7 @@ function classify(rel) {
   if (rel.startsWith('solutions/') || rel.startsWith('cases/') || rel === 'cases.html' || rel.startsWith('city/')) {
     return { cat: '专题' };
   }
-  if (rel.startsWith('tools/') || rel === 'ai-match.html' || rel === 'delivery-tracking.html' || rel.startsWith('linyi/')) {
+  if (rel.startsWith('tools/') || rel === 'delivery-tracking.html' || rel.startsWith('linyi/')) {
     return { cat: '工具' };
   }
   return { cat: '专题' };
@@ -86,7 +86,6 @@ function classify(rel) {
 
 /* ---------- 工具类页面功能描述 ---------- */
 const TOOL_DESC = {
-  'ai-match.html': 'AI 智能企服匹配引擎使用说明：在对话框中用自然语言描述出海需求（目标国家/地区、业务类型、是否需要银行开户、年审报税或商标），系统基于本地规则引擎识别服务组合，生成包含服务清单、办理周期与材料明细的方案参考；识别不到时会引导补充信息或转人工顾问。',
   'delivery-tracking.html': '实时交付追踪系统使用说明：下单后获得专属订单追踪页，按时间线查看核名、文件签署、政府提交、领取证书、银行预约与账户激活等办理节点，关键步骤主动推送提醒，办理文件可随时归档下载，无需反复催问进度。',
   'tools/cost-calculator.html': '出海成本与周期速查工具使用说明：选择注册地即可查看监管机构、公司类型、参考办理周期与政府规费参考区间，并对照多个热门注册地；政府规费按官方公开口径整理，服务费统一采用定制报价，具体以顾问确认为准。',
 };

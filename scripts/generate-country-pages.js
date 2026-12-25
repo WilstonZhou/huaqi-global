@@ -128,7 +128,7 @@ countries.forEach(function (c) {
     body += '\n\n<!-- 深度指南 -->\n<section class="section">\n  <div class="container">\n    <div class="info-card p-24"><h3>深度阅读</h3><p class="mb-8">' + c.article.title + '</p><a class="btn btn-outline btn-sm" href="' + c.article.link + '">' + c.article.title + ' →</a></div>\n  </div>\n</section>';
   }
   body += '\n\n<!-- FAQ -->\n<section class="section section-soft">\n  <div class="container container-sm">\n    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">' + c.name + '公司注册常见问题</h2></div>\n    <div>' + lib.faqItems(c.faqs) + '</div>\n  </div>\n</section>';
-  body += '\n\n' + lib.ctaBanner('3 分钟生成您的' + c.name + '出海方案', 'AI 智能匹配 + 定制报价 + 交付追踪,全流程透明可控', p);
+  body += '\n\n' + lib.ctaBanner('3 分钟生成您的' + c.name + '出海方案', '顾问定制报价 + 交付追踪,全流程透明可控', p);
   write('country/' + c.slug + '.html', lib.buildPage({
     prefix: p,
     canonical: 'https://hq10000.com/country/' + c.slug,
@@ -157,7 +157,7 @@ countries.forEach(function (c) {
   body += lib.hubSections(hubs.country.sections);
   body += '\n\n<!-- FAQ -->\n<section class="section section-soft">\n  <div class="container container-sm">\n    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">选择注册地常见问题</h2></div>\n    <div>' + lib.faqItems(hubs.country.faqs) + '</div>\n  </div>\n</section>';
   body += '\n\n<!-- 更多国家 -->\n<section class="section">\n  <div class="container">\n    <div class="section-header"><span class="section-eyebrow">MORE COUNTRIES</span><h2 class="section-title">更多国家与地区</h2><p class="section-desc">越南、柬埔寨、菲律宾、印尼、印度、阿联酋、沙特、迪拜自由区、澳大利亚、加拿大、德国、法国、荷兰、爱尔兰、卢森堡、塞浦路斯、马耳他、开曼群岛、BVI 等 60 多个国家/地区均可办理,具体方案请咨询顾问。</p></div>\n    <div class="text-center"><a href="' + p + 'global-network" class="btn btn-outline">查看全球 60+ 国家/地区网络 →</a></div>\n  </div>\n</section>';
-  body += '\n\n' + lib.ctaBanner('不确定选哪个国家?', 'AI 智能匹配引擎,3 分钟根据您的业务推荐最优注册方案', p);
+  body += '\n\n' + lib.ctaBanner('不确定选哪个国家?', '顾问结合您的业务推荐最优注册方案', p);
   write('country/index.html', lib.buildPage({
     prefix: p,
     canonical: 'https://hq10000.com/country',

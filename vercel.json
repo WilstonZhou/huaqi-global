@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/ai-match",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
       "source": "/404",
       "destination": "/",
       "permanent": true

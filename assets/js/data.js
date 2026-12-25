@@ -694,7 +694,6 @@ window.HQ_DATA = {
       ]}
     ], all: { name: '查看全部服务 →', link: 'services' }},
     { name: '全球网络', link: 'global-network' },
-    { name: 'AI 智能匹配', link: 'ai-match', badge: 'NEW' },
     { name: '交付追踪', link: 'delivery-tracking' },
     { name: '知识中心', link: 'knowledge', dropdown: [
       { name: '新加坡注册指南', link: 'knowledge/singapore-registration-guide' },

@@ -95,7 +95,7 @@ pages.forEach(function (pg) {
     '    <div class="section-header"><span class="section-eyebrow">FAQ</span><h2 class="section-title">' + pg.name + '常见问题</h2></div>\n' +
     '    <div>' + lib.faqItems(pg.faqs) + '</div>\n  </div>\n</section>';
 
-  body += '\n\n' + lib.ctaBanner('不确定' + pg.name + '是否适用于您?', 'AI 智能匹配 3 分钟出初步方案,或由顾问一对一确认材料与周期', p);
+  body += '\n\n' + lib.ctaBanner('不确定' + pg.name + '是否适用于您?', '顾问一对一确认材料与周期,首次沟通免费', p);
 
   write('country/' + pg.slug + '.html', lib.buildPage({
     prefix: p,
