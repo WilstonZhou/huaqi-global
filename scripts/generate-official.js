@@ -15,7 +15,7 @@ const lib = require('./site-lib');
 const gitDate = require('./git-date');
 
 const ROOT = path.join(__dirname, '..');
-const P = '../';
+const P = './';
 const CANONICAL = 'https://hq10000.com/official';
 const TODAY = new Date().toISOString().slice(0, 10);
 
