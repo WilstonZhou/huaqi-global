@@ -127,6 +127,8 @@ function injectHead(html, cls) {
 }
 
 function injectSearchButton(html, rel) {
+  // 首页顶部不注入搜索入口:首页只用 hero 搜索框(2026-12 需求,勿再改回)
+  if (rel === 'index.html') return html;
   if (html.includes('id="navSearchBtn"')) return html;
   const toggleIdx = html.indexOf('<button class="nav-toggle"');
   if (toggleIdx >= 0) {
