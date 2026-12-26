@@ -63,6 +63,27 @@ cities.forEach(function (c) {
     }).join('') +
     '      </tbody>\n    </table></div>\n  </div>\n</section>';
 
+  if (c.official && c.official.length) {
+    body += '\n\n<section class="section">\n  <div class="container container-sm">\n' +
+      '    <div class="section-header"><span class="section-eyebrow">官方数据</span>' +
+      '<h2 class="section-title">' + c.name + '产业与外贸基本盘(官方口径)</h2></div>\n' +
+      '    <div class="hub-table-wrap mt-24"><table class="pricing-table facts-table">\n' +
+      '      <thead><tr><th>指标</th><th>官方数据</th></tr></thead>\n      <tbody>\n' +
+      c.official.map(function (f) {
+        return '        <tr><td data-label="指标">' + f.k + '</td><td>' + f.v + '</td></tr>\n';
+      }).join('') +
+      '      </tbody>\n    </table></div>\n  </div>\n</section>';
+  }
+
+  if (c.local && c.local.length) {
+    body += '\n\n<section class="section section-soft">\n  <div class="container">\n' +
+      '    <div class="section-header"><span class="section-eyebrow">本地工具</span>' +
+      '<h2 class="section-title">' + c.name + '本地可用的诊断与咨询入口</h2></div>\n' +
+      '    <div class="grid-2">' + c.local.map(function (l) {
+        return '<div class="info-card p-24"><h3 style="margin-top:0;"><a href="' + l.href + '">' + l.t + '</a></h3><p>' + l.d + '</p></div>';
+      }).join('') + '</div>\n  </div>\n</section>';
+  }
+
   body += '\n\n<section class="section section-soft">\n  <div class="container container-sm">\n' +
     '    <div class="section-header"><span class="section-eyebrow">配套服务</span>' +
     '<h2 class="section-title">' + c.name + '出海需要的服务</h2></div>\n' +
@@ -129,9 +150,9 @@ hub += '\n\n' + lib.ctaBanner('你的城市不在列表里?', '出海路径取�
 write('city/index.html', lib.buildPage({
   prefix: p,
   canonical: 'https://hq10000.com/city',
-  title: '城市出海指南 | 义乌/东莞/厦门/宁波出海路径 | HQ10000华企环球',
-  desc: '按城市产业看企业出海路径：义乌小商品与跨境电商、东莞制造业建厂、厦门跨境电商与东南亚、宁波外贸与海外仓，附主体与合规要点。',
-  keywords: '城市出海,义乌出海,东莞出海,厦门出海,宁波出海,企业出海路径',
+  title: '城市出海指南 | 义乌/东莞/厦门/宁波/临沂出海路径 | HQ10000华企环球',
+  desc: '按城市产业看企业出海路径：义乌小商品与跨境电商、东莞制造业建厂、厦门跨境电商与东南亚、宁波外贸与海外仓、临沂木业板材/食品罐头/五金机电与商城跨境，附主体与合规要点。',
+  keywords: '城市出海,义乌出海,东莞出海,厦门出海,宁波出海,临沂出海,企业出海路径',
   schemas: [
     lib.breadcrumbSchema([
       { name: '首页', url: 'https://hq10000.com' },
