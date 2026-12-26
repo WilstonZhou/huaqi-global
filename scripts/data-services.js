@@ -1461,7 +1461,7 @@ module.exports = [
     title: 'BUD 专项基金申请(2026 全览)',
     metaTitle: 'BUD专项基金申请 | 700万资助 · 1:3配对 | 华企环球',
     metaDesc: '香港BUD专项基金总览:累计700万港元、单项目80万、政府与企业1:3配对,覆盖50个经济体。含申请易、电商易与一般申请三条轨道、评审标准、拨款路径与合规要求。',
-    intro: '<strong>BUD 专项基金</strong>是香港政府资助本地企业「发展品牌、升级转型、拓展内销」的专项计划,由香港生产力促进局(HKPC)执行,企业累计上限 <strong>HK$700 万</strong>。2026 年它连改三次:6 月扩大地域并提高申请易上限、7 月并入 EMF、11 月再扩至 50 个经济体。现行规则是<strong>政府 1 : 企业 3</strong>、单项目上限 80 万,并分成三条轨道——轨道选错,预算、文件和评审重点都要重做。',
+    intro: '<strong>BUD 专项基金</strong>是香港政府资助本地企业「发展品牌、升级转型、拓展内销」的专项计划,由香港生产力促进局(HKPC)执行,企业累计上限 <strong>HK$700 万</strong>。2026 年它连改三次:6 月扩大地域并提高申请易上限、7 月并入 EMF、11 月再扩至 50 个经济体。现行规则是<strong>政府 1 : 企业 3</strong>、单项目上限 80 万,并分成三条轨道——轨道选错,预算、文件和评审重点都要重做。三条轨道各有专页:<a href="../services/bud-general">一般申请</a> · <a href="../services/bud-easy">申请易</a> · <a href="../services/bud-ecommerce">电商易</a>。',
     stats: [
       { label: '累计资助上限', value: 'HK$700 万' },
       { label: '配对比例', value: '政府 25%(1:3)' },
@@ -1506,6 +1506,17 @@ module.exports = [
           '<strong>一般申请</strong>:每宗 80 万,60 个工作日,范围最广,可含新设业务单位、增聘员工、机器设备模具、产品样本与各类市场推广;细节见 <a href="../services/bud-general">一般申请专页</a>',
           '三条轨道各自每 3 个月可交 1 宗,全部计入 700 万与 70 个项目',
           '不知道该选哪条:预算 15 万以内、只做推广物料,走申请易;目标是内地/东盟电商盘子,走电商易;要设点、招人、买设备,走一般申请'
+        ]
+      },
+      {
+        h2: true, h: '三条轨道专页:按目标直接进对应页面',
+        paras: [
+          '三条轨道共用 HK$700 万累计上限与 70 个核准项目上限,但额度、审批时间、资助地域与措施范围都不同;每一轨道的完整细则(开支上限、资格、流程、常见误区)写在各自的专页。'
+        ],
+        list: [
+          '<a href="../services/bud-general">BUD 一般申请(General BUD)专页</a>:单宗 80 万、24 个月、资助地域 50 个经济体;可设新业务单位、增聘员工、买设备、做广告与展览;第(i)/第(ii)类申请',
+          '<a href="../services/bud-easy">BUD 申请易(Easy BUD)专页</a>:单宗 15 万、30 个工作日、12 个月完成、不设首期;只做 10 项特定措施,必须由香港企业自行执行',
+          '<a href="../services/bud-ecommerce">BUD 电商易(EComEasy)专页</a>:单宗 80 万、企业累计 100 万、60 个工作日;只做内地与东盟十国的六类电商措施'
         ]
       },
       {
@@ -1626,9 +1637,10 @@ module.exports = [
       { q: '找代办机构更容易获批吗?', a: '没有这回事。执行机构公开声明不委派或指定任何顾问公司,自称官方指定或认可属误导。专业方可以协助准备材料,但申请主体与项目统筹人必须是企业自己的员工。' }
     ],
     related: [
-      { t: 'BUD 电商易申请', d: '电商专项 80 万 · 内地与东盟', l: '../services/bud-ecommerce' },
-      { t: '香港公司注册', d: 'CR 有限公司 · 3-7 个工作日', l: '../country/hk' },
-      { t: '香港公司审计', d: '法定审计报告 · 执业会计师', l: '../services/hk-audit' }
+      { t: 'BUD 一般申请', d: '主力轨道 80 万 · 24 个月 · 50 个经济体', l: '../services/bud-general' },
+      { t: 'BUD 申请易', d: '小额快轨 15 万 · 30 个工作日', l: '../services/bud-easy' },
+      { t: 'BUD 电商易', d: '电商专轨 80 万 · 内地与东盟十国', l: '../services/bud-ecommerce' },
+      { t: '香港公司注册', d: 'CR 有限公司 · 3-7 个工作日', l: '../country/hk' }
     ]
   },
   {
@@ -1636,7 +1648,7 @@ module.exports = [
     title: 'BUD 电商易(EComEasy)申请服务',
     metaTitle: 'BUD电商易(EComEasy)申请 | 80万·1:3配对',
     metaDesc: 'BUD电商易(EComEasy)由生产力局执行:单项目上限HK$80万,政府1:企业3(政府最多25%),企业累计HK$100万并计入700万总上限。只做内地与东盟十国,2024年7月15日推出。含六类可资助措施、不可资助开支、季度批次、60个工作日审批与首期拨款20%。',
-    intro: '本页只讲电商易专轨;基金通用规则见 <a href="../services/bud-fund">BUD 专项基金总览</a>。<strong>BUD 电商易(EComEasy)</strong>是香港「BUD 专项基金」下专做电商的一条轨道,2024 年 7 月 15 日推出,由香港生产力促进局(HKPC)执行。只资助香港企业用电子商贸开拓<strong>中国内地与东盟十国</strong>市场:每宗上限 HK$80 万,政府与企业 <strong>1 : 3</strong> 配对(政府最多 25%,企业现金不少于 75%),企业于电商易的累计上限 HK$100 万并计入全基金 HK$700 万。想先看全基金三条轨道,可读 <a href="../services/bud-fund">BUD 专项基金总览</a>。',
+    intro: '本页只讲电商易专轨;基金通用规则见 <a href="../services/bud-fund">BUD 专项基金总览</a>,姊妹轨道见 <a href="../services/bud-general">一般申请</a>与 <a href="../services/bud-easy">申请易</a>。<strong>BUD 电商易(EComEasy)</strong>是香港「BUD 专项基金」下专做电商的一条轨道,2024 年 7 月 15 日推出,由香港生产力促进局(HKPC)执行。只资助香港企业用电子商贸开拓<strong>中国内地与东盟十国</strong>市场:每宗上限 HK$80 万,政府与企业 <strong>1 : 3</strong> 配对(政府最多 25%,企业现金不少于 75%),企业于电商易的累计上限 HK$100 万并计入全基金 HK$700 万。想先看全基金三条轨道,可读 <a href="../services/bud-fund">BUD 专项基金总览</a>。',
     stats: [
       { label: '单项目上限', value: 'HK$80 万' },
       { label: '电商易累计上限', value: 'HK$100 万' },
@@ -1669,7 +1681,7 @@ module.exports = [
         ],
         list: [
           '<strong>本批次截止</strong>:一般申请及「电商易」申请按批次分批处理,本批次截止日期为 2026 年 12 月 31 日(香港时间 23:59);截止日期后收到的申请,会与下一批截止日期前收到的申请一同处理',
-          '<strong>电商易不受扩容影响</strong>:2026 年 6 月 15 日与 11 月 2 日的两次地域扩容(新增沙特阿拉伯、孟加拉国、埃及、匈牙利、巴基斯坦、哈萨克斯坦、蒙古、巴西、乌兹别克斯坦、卡塔尔)及「申请易」每宗上限提高至 15 万元,均只适用于一般申请和申请易;要打这些市场请走一般申请,规则见 <a href="../services/bud-fund">BUD 专项基金总览</a>',
+          '<strong>电商易不受扩容影响</strong>:2026 年 6 月 15 日与 11 月 2 日的两次地域扩容(新增沙特阿拉伯、孟加拉国、埃及、匈牙利、巴基斯坦、哈萨克斯坦、蒙古、巴西、乌兹别克斯坦、卡塔尔)及「申请易」每宗上限提高至 15 万元,均只适用于 <a href="../services/bud-general">一般申请</a>和 <a href="../services/bud-easy">申请易</a>;要打这些市场请走一般申请或申请易,规则见 <a href="../services/bud-fund">BUD 专项基金总览</a>',
           '<strong>申请指引</strong>:电商易的资助范围、拨款与报告要求以官方最新一期申请指引为准(<a href="https://mainland.bud.hkpc.org/zh-hant/content/application#Guide" target="_blank" rel="noopener">BUD 申请指引</a>)',
           '<strong>查询</strong>:办公时间(逢星期一至星期五上午 9 时至下午 6 时,公众假期除外)致电 (852) 2788 6088,或电邮 <a href="mailto:bud_sec@hkpc.org">bud_sec@hkpc.org</a> 与「BUD 专项基金执行机构」联系',
           '<strong>消息来源</strong>:<a href="https://www.bud.hkpc.org/" target="_blank" rel="noopener">www.bud.hkpc.org</a>(BUD 专项基金官方网站)'
@@ -1845,8 +1857,9 @@ module.exports = [
       { q: '电商易、申请易、一般申请能同时申请吗?', a: '可以,三条轨道每间企业每 3 个月各可交 1 宗,但同一笔开支不得重复申报。常见做法是电商易做线上盘子,一般申请做设点、增聘与设备,额度合并计入 700 万总上限。' }
     ],
     related: [
-      { t: 'BUD 专项基金总览', d: '700 万 · 三条轨道 · 评审与拨款', l: '../services/bud-fund' },
-      { t: '香港公司注册', d: 'CR 有限公司 · 3-7 个工作日', l: '../country/hk' },
+      { t: 'BUD 专项基金总览', d: '700 万 · 三条轨道 · 采购与评审', l: '../services/bud-fund' },
+      { t: 'BUD 一般申请', d: '主力轨道 80 万 · 24 个月 · 50 个经济体', l: '../services/bud-general' },
+      { t: 'BUD 申请易', d: '小额快轨 15 万 · 30 个工作日', l: '../services/bud-easy' },
       { t: '香港公司审计', d: '法定审计报告 · 执业会计师', l: '../services/hk-audit' }
     ]
   },
