@@ -1248,3 +1248,10 @@ a:focus-visible, button:focus-visible,
   .hero-search-ico { left: 14px; }
   .hero-search-btn { padding: 0 18px; font-size: 15px; }
 }
+
+/* 作者署名（inject-author-byline.js）：文章首屏副标题下方 */
+.article-byline { margin: 14px 0 0; font-size: 14px; color: rgba(255,255,255,.82); }
+.article-byline a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.article-byline .byline-role { opacity: .8; }
+.author-articles { margin: 0; padding-left: 20px; line-height: 2; }
+.author-articles .author-date { color: var(--c-muted); font-size: 13px; margin-left: 6px; }

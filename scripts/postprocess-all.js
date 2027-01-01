@@ -33,6 +33,8 @@ const STEPS = [
   'scripts/inject-analytics.js',      // 生成器重建 <head> 后补 Vercel Analytics / Speed Insights
   'scripts/inject-static-contact.js', // 页脚手机号 tel: 静态兜底（不依赖 main.js）
   'scripts/inject-official-domain.js', // 页脚唯一官网声明（链接 /official 核验）
+  'scripts/inject-author-byline.js',   // 内容页可见作者署名（Wilson → /author/wilson）
+  'scripts/inject-footer-links.js',    // 页脚「关于」栏补 作者/更新日志 入口
   'scripts/postprocess-brand.js',     // 品牌口径归一（title/OG/schema/H1/footer），规范见 BRAND.md
   'scripts/inject-search.js',         // 站内搜索：导航入口/弹层/Pagefind 打标/首页弱化入口/工具页描述
   'scripts/update-sitemap-lastmod.js',

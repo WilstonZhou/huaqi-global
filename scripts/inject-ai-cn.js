@@ -23,7 +23,16 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const DRY = process.argv.includes('--dry-run');
 const SITE = 'https://hq10000.com';
-const AUTHOR = '华企环球（深圳）国际咨询有限公司';
+const AUTHOR = 'Wilson';
+const AUTHOR_ID = SITE + '/author/wilson#person';
+const AUTHOR_NODE = {
+  '@type': 'Person',
+  '@id': AUTHOR_ID,
+  name: 'Wilson',
+  jobTitle: 'CEO',
+  url: SITE + '/author/wilson',
+  worksFor: { '@id': SITE + '/#organization' }
+};
 const SOURCE_DATE = '2026-11-25';
 
 const SOURCE_START = '<!-- ai-cn:source:start -->';
@@ -168,8 +177,12 @@ function ensureHreflang(html, canonical) {
 }
 
 function ensureAuthorMeta(html) {
-  if (/<meta\s+name=["']author["']/i.test(html)) return { html: html, changed: false };
   const tag = '<meta name="author" content="' + AUTHOR + '">';
+  const cur = html.match(/<meta\s+name=["']author["'][^>]*>/i);
+  if (cur) {
+    if (cur[0].indexOf('content="' + AUTHOR + '"') !== -1) return { html: html, changed: false };
+    return { html: html.replace(cur[0], tag), changed: true };
+  }
   const d = html.match(/<meta\s+name=["']description["'][^>]*>/i);
   if (d) return { html: html.replace(d[0], d[0] + '\n' + tag), changed: true };
   if (html.indexOf('</head>') !== -1) return { html: html.replace('</head>', tag + '\n</head>'), changed: true };
@@ -221,8 +234,12 @@ function enrichLd(html, rel) {
     for (const node of nodesOf(obj)) {
       if (!node || typeof node !== 'object' || Array.isArray(node)) continue;
       if (hasType(node, ARTICLE_TYPES)) {
-        if (node.author && hasType(node.author, ['Organization']) && !node.author['@id']) {
-          node.author = { '@id': SITE + '/#organization' };
+        // 署名改为真实作者 Wilson（E-E-A-T / GEO 清单「真实作者」）；
+        // 旧版本把 Article.author 指向 #organization 或只写公司名，这里统一改写。
+        const a = node.author;
+        const orgRef = a && (a['@id'] === SITE + '/#organization' || hasType(a, ['Organization']));
+        if (!a || (a && a['@id'] !== AUTHOR_ID && (orgRef || a.name === '华企环球（深圳）国际咨询有限公司'))) {
+          node.author = JSON.parse(JSON.stringify(AUTHOR_NODE));
           touched = true;
         }
         if (node.publisher === undefined) {
