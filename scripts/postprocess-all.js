@@ -25,6 +25,7 @@ const STEPS = [
   'scripts/inject-llms-facts.js',
   'scripts/prerender-faq.js',
   'scripts/prerender-home.js',        // 必须在 inject-datemodified.js 之前
+  'scripts/inject-fanout-faq.js',     // query fan-out 补充 FAQ（须在 prerender-home 之后,否则首页 FAQ 会被覆盖）
   'scripts/inject-datemodified.js',   // 补出 WebPage 节点
   'scripts/inject-visible-date.js',   // 必须在 datemodified 与 prerender-home 之后
   'scripts/inject-ai-cn.js',          // 第二遍：WebPage 已存在，citation 落位
