@@ -6,7 +6,7 @@
  * 为什么:41 篇内容页（知识/政策动态/案例）有 Article 结构化数据与发布日期,
  * 但页面上没有作者名。AI 引擎与读者判断 E-E-A-T 时要看到「谁写的」。
  *
- * 口径:作者 = Wilson（华企环球 CEO），链接到 /author/wilson；只加署名,不改正文。
+ * 口径:作者 = Wilston（华企环球 CEO），链接到 /author/wilston；只加署名,不改正文。
  * 位置:page-hero 内 page-subtitle 之后,首屏可见。
  * 幂等标记: article-byline:start/end。
  *
@@ -39,14 +39,19 @@ function prefixOf(file) {
 let changed = 0, skipped = 0;
 for (const file of walk(ROOT)) {
   let html = fs.readFileSync(file, 'utf8');
-  if (html.indexOf('article-byline:start') !== -1) { skipped++; continue; }
   // 只处理有 Article 结构化数据的内容页
   if (!/"@type": "Article"/.test(html)) { skipped++; continue; }
+  const p = prefixOf(file);
+  const block = '<!-- article-byline:start --><p class="article-byline">作者：<a href="' + p + 'author/wilston" rel="author">Wilston</a> <span class="byline-role">· 华企环球 CEO</span></p><!-- article-byline:end -->';
+  if (html.indexOf('article-byline:start') !== -1) {
+    // 已注入:内容/链接有变化(如改名)时整体纠正
+    const fixed = html.replace(/<!-- article-byline:start -->[\s\S]*?<!-- article-byline:end -->/, block);
+    if (fixed !== html) { if (!DRY) fs.writeFileSync(file, fixed, 'utf8'); changed++; } else skipped++;
+    continue;
+  }
   const sub = html.match(/<p class="page-subtitle">[\s\S]*?<\/p>/);
   if (!sub) { skipped++; continue; }
-  const p = prefixOf(file);
-  const block = '\n    <!-- article-byline:start --><p class="article-byline">作者：<a href="' + p + 'author/wilson" rel="author">Wilson</a> <span class="byline-role">· 华企环球 CEO</span></p><!-- article-byline:end -->';
-  html = html.replace(sub[0], sub[0] + block);
+  html = html.replace(sub[0], sub[0] + '\n    ' + block);
   if (!DRY) fs.writeFileSync(file, html, 'utf8');
   changed++;
 }

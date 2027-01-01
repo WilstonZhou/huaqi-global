@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/author/wilson",
+      "destination": "/author/wilston",
+      "permanent": true
+    },
+    {
       "source": "/ai-match",
       "destination": "/contact",
       "permanent": true

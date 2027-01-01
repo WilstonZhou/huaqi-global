@@ -23,14 +23,14 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const DRY = process.argv.includes('--dry-run');
 const SITE = 'https://hq10000.com';
-const AUTHOR = 'Wilson';
-const AUTHOR_ID = SITE + '/author/wilson#person';
+const AUTHOR = 'Wilston';
+const AUTHOR_ID = SITE + '/author/wilston#person';
 const AUTHOR_NODE = {
   '@type': 'Person',
   '@id': AUTHOR_ID,
-  name: 'Wilson',
+  name: 'Wilston',
   jobTitle: 'CEO',
-  url: SITE + '/author/wilson',
+  url: SITE + '/author/wilston',
   worksFor: { '@id': SITE + '/#organization' }
 };
 const SOURCE_DATE = '2026-11-25';
@@ -234,11 +234,12 @@ function enrichLd(html, rel) {
     for (const node of nodesOf(obj)) {
       if (!node || typeof node !== 'object' || Array.isArray(node)) continue;
       if (hasType(node, ARTICLE_TYPES)) {
-        // 署名改为真实作者 Wilson（E-E-A-T / GEO 清单「真实作者」）；
+        // 署名改为真实作者 Wilston（E-E-A-T / GEO 清单「真实作者」）；
         // 旧版本把 Article.author 指向 #organization 或只写公司名，这里统一改写。
         const a = node.author;
         const orgRef = a && (a['@id'] === SITE + '/#organization' || hasType(a, ['Organization']));
-        if (!a || (a && a['@id'] !== AUTHOR_ID && (orgRef || a.name === '华企环球（深圳）国际咨询有限公司'))) {
+        const oldAuthorRef = a && (a['@id'] === SITE + '/author/wilson#person' || a.name === 'Wilson');
+        if (!a || (a['@id'] !== AUTHOR_ID && (orgRef || oldAuthorRef || a.name === '华企环球（深圳）国际咨询有限公司'))) {
           node.author = JSON.parse(JSON.stringify(AUTHOR_NODE));
           touched = true;
         }

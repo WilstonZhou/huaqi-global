@@ -12,7 +12,7 @@ module.exports = [
       '19 个页面的 Meta Description 扩写（8 个案例 hub、4 个城市页、5 篇知识、香港报税、美国年审）',
       '/linyi 页面标题层级修正（h4 → h3）',
       '/official 与 /cases 页内部链接前缀修正，/official 增加相关页面入口',
-      '新增作者页 /author/wilson，知识、动态、案例共 41 篇署名文章挂 Person 结构化数据'
+      '新增作者页 /author/wilston，知识、动态、案例共 41 篇署名文章挂 Person 结构化数据'
     ]
   },
   {
