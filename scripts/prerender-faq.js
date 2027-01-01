@@ -41,23 +41,30 @@ const EMPTY_RE = /(<div id="faqList">)([\s\S]*?)(<\/div>\s*<div class="text-cent
 const EMPTY_SIMPLE = /<div id="faqList"><\/div>/;
 
 function withSchema(html) {
-  if (html.includes('"@type": "FAQPage"') || html.includes('"@type":"FAQPage"')) return html;
-  const node = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: FAQ.slice(0, 8).map((f) => ({
-      '@type': 'Question',
-      name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
-    })),
-  };
+  const mainEntity = FAQ.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  }));
+  // 已有 FAQPage:按当前数据源重建 mainEntity,避免可见问答与 schema 条数不一致
+  if (html.includes('"@type": "FAQPage"') || html.includes('"@type":"FAQPage"')) {
+    return html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, function (block, body) {
+      if (body.indexOf('"FAQPage"') === -1) return block;
+      let obj;
+      try { obj = JSON.parse(body); } catch (e) { return block; }
+      obj.mainEntity = mainEntity;
+      return '<script type="application/ld+json">\n' + JSON.stringify(obj, null, 2) + '\n</script>';
+    });
+  }
+  const node = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: mainEntity };
   const block = '<script type="application/ld+json">\n' + JSON.stringify(node, null, 2) + '\n</script>\n';
   const i = html.indexOf('</head>');
   return i === -1 ? html : html.slice(0, i) + block + html.slice(i);
 }
 
 let changed = 0;
-const targets = ['contact.html', 'delivery-tracking.html'];
+// contact.html 已改为静态 FAQ(页面专属 7 条),不再由本脚本重渲染
+const targets = ['delivery-tracking.html'];
 
 for (const rel of targets) {
   const file = path.join(ROOT, rel);
