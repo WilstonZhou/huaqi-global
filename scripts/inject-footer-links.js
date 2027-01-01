@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /*
- * 页脚「关于」栏补两个入口：作者 Wilson（/author/wilson）、更新日志（/changelog）。
+ * 页脚「关于」栏补两个入口：作者 Wilston（/author/wilston）、更新日志（/changelog）。
  *
  * 为什么:新页面需要站内入口才能被爬虫发现并传递权重；改动只加两行链接,
  * 不动导航/首屏,不影响转化路径。
@@ -38,7 +38,7 @@ let changed = 0, skipped = 0;
 for (const file of walk(ROOT)) {
   let html = fs.readFileSync(file, 'utf8');
   const p = depthPrefix(file);
-  const add = '<!-- footer-links:start --><a href="' + p + 'author/wilson">作者 Wilson</a><a href="' + p + 'changelog">更新日志</a><!-- footer-links:end -->';
+  const add = '<!-- footer-links:start --><a href="' + p + 'author/wilston">作者 Wilston</a><a href="' + p + 'changelog">更新日志</a><!-- footer-links:end -->';
   if (html.indexOf('footer-links:start') !== -1) {
     // 已注入:仅当前缀写错(如子目录页用了 ./)时纠正
     const fixed = html.replace(/<!-- footer-links:start -->[\s\S]*?<!-- footer-links:end -->/, add);

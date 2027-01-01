@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 'use strict';
 /*
- * 生成 /author/wilson —— 作者主页（E-E-A-T：真实作者 + 简介 + 署名文章列表）。
+ * 生成 /author/wilston —— 作者主页（E-E-A-T：真实作者 + 简介 + 署名文章列表）。
  *
- * 署名口径：Wilson，华企环球（深圳）国际咨询有限公司 CEO。
+ * 署名口径：Wilston，华企环球（深圳）国际咨询有限公司 CEO。
  * 只写已知事实，不编造个人履历/学历/过往公司。
  *
  * 用法: node scripts/generate-author.js
@@ -15,7 +15,7 @@ const lib = require('./site-lib');
 const ROOT = path.join(__dirname, '..');
 const P = '../';
 const SITE = 'https://hq10000.com';
-const CANONICAL = SITE + '/author/wilson';
+const CANONICAL = SITE + '/author/wilston';
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const TOPICS = [
@@ -83,16 +83,16 @@ const articles = collectArticles();
 
 let body = lib.hero({
   prefix: P,
-  breadcrumb: '<a href="../">首页</a> / 作者 / Wilson',
-  title: 'Wilson · 华企环球 CEO',
-  subtitle: '企业出海与跨境合规服务从业者，华企环球（深圳）国际咨询有限公司 CEO。本页为 Wilson 的署名文章与关注领域。'
+  breadcrumb: '<a href="../">首页</a> / 作者 / Wilston',
+  title: 'Wilston · 华企环球 CEO',
+  subtitle: '企业出海与跨境合规服务从业者，华企环球（深圳）国际咨询有限公司 CEO。本页为 Wilston 的署名文章与关注领域。'
 });
 
 body += '<section class="section"><div class="container container-sm">' +
   '<div class="info-card" style="text-align:left;padding:22px 24px;">' +
   '<div class="info-label">作者简介</div>' +
-  '<p style="margin:10px 0 0;line-height:1.9;">Wilson 是华企环球（深圳）国际咨询有限公司 CEO。华企环球团队自 2018 年起从事企业出海服务，现运营主体成立于 2023 年 11 月，总部位于深圳，是马来西亚 SSM 持牌公司秘书机构，业务覆盖 60 多个国家及地区。</p>' +
-  '<p style="margin:10px 0 0;line-height:1.9;">Wilson 长期关注中国企业与个人出海的主体设立、银行开户、VAT/EPR 合规、年审审计报税、跨境架构与资金路径等实务问题，主导本站知识中心与政策动态的内容方向。</p>' +
+  '<p style="margin:10px 0 0;line-height:1.9;">Wilston 是华企环球（深圳）国际咨询有限公司 CEO。华企环球团队自 2018 年起从事企业出海服务，现运营主体成立于 2023 年 11 月，总部位于深圳，是马来西亚 SSM 持牌公司秘书机构，业务覆盖 60 多个国家及地区。</p>' +
+  '<p style="margin:10px 0 0;line-height:1.9;">Wilston 长期关注中国企业与个人出海的主体设立、银行开户、VAT/EPR 合规、年审审计报税、跨境架构与资金路径等实务问题，主导本站知识中心与政策动态的内容方向。</p>' +
   '<p style="margin:10px 0 0;line-height:1.9;color:var(--c-muted);font-size:14px;">联系方式：官方邮箱 contact@hq10000.com · 官方电话 186-1090-2181 · <a href="../contact">联系我们</a></p>' +
   '</div>' +
   '<h2 style="margin-top:36px;">关注领域</h2>' +
@@ -105,13 +105,13 @@ body += '<section class="section"><div class="container container-sm">' +
   articlesHtml(articles) +
   '</div></section>';
 
-body += lib.ctaBanner('有出海合规问题要问 Wilson 的团队?', '拨打 186-1090-2181,或在线提交需求,由出海顾问对接', P);
+body += lib.ctaBanner('有出海合规问题要问 Wilston 的团队?', '拨打 186-1090-2181,或在线提交需求,由出海顾问对接', P);
 
 const person = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   '@id': CANONICAL + '#person',
-  name: 'Wilson',
+  name: 'Wilston',
   jobTitle: 'CEO',
   worksFor: { '@id': SITE + '/#organization' },
   url: CANONICAL,
@@ -124,7 +124,7 @@ const page = {
   '@type': 'ProfilePage',
   '@id': CANONICAL + '#webpage',
   url: CANONICAL,
-  name: 'Wilson · 华企环球 CEO',
+  name: 'Wilston · 华企环球 CEO',
   inLanguage: 'zh-CN',
   isPartOf: { '@id': SITE + '/#website' },
   about: { '@id': CANONICAL + '#person' },
@@ -136,21 +136,21 @@ const page = {
 const html = lib.buildPage({
   prefix: P,
   canonical: CANONICAL,
-  title: 'Wilson:华企环球 CEO 作者简介',
-  desc: 'Wilson 是华企环球（深圳）国际咨询有限公司 CEO，关注企业出海、海外公司注册、银行开户、VAT/EPR 与跨境合规。本页为 Wilson 的简介、关注领域与署名文章列表。',
-  keywords: 'Wilson,华企环球 CEO,华企环球作者,企业出海顾问',
+  title: 'Wilston:华企环球 CEO 作者简介',
+  desc: 'Wilston 是华企环球（深圳）国际咨询有限公司 CEO，关注企业出海、海外公司注册、银行开户、VAT/EPR 与跨境合规。本页为 Wilston 的简介、关注领域与署名文章列表。',
+  keywords: 'Wilston,华企环球 CEO,华企环球作者,企业出海顾问',
   ogType: 'profile',
   schemas: [
     person,
     page,
     lib.breadcrumbSchema([
       { name: '首页', url: SITE },
-      { name: '作者 Wilson', url: CANONICAL }
+      { name: '作者 Wilston', url: CANONICAL }
     ])
   ],
   body: body
 });
 
 fs.mkdirSync(path.join(ROOT, 'author'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'author', 'wilson.html'), html, 'utf8');
-console.log('generated: author/wilson.html (' + html.length + ' bytes, ' + articles.length + ' articles)');
+fs.writeFileSync(path.join(ROOT, 'author', 'wilston.html'), html, 'utf8');
+console.log('generated: author/wilston.html (' + html.length + ' bytes, ' + articles.length + ' articles)');
