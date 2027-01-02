@@ -110,14 +110,14 @@ function footerHtml(p) {
     '      <a href="' + p + 'services/hk-bank-account">香港银行开户</a><a href="' + p + 'services/sg-bank-account">新加坡银行开户</a><a href="' + p + 'services/us-bank-account">美国银行开户</a><a href="' + p + 'services/eu-trademark">欧盟商标</a><a href="' + p + 'services/trademark-transfer">商标转让</a><a href="' + p + 'services/trademark-renewal">商标续展</a><a href="' + p + 'services/patent">海外专利</a><a href="' + p + 'services/pct-patent">PCT专利</a><a href="' + p + 'services/patent-search">专利检索</a>\n' +
     '    </div>\n' +
     '    <div class="footer-col"><h3>知识中心</h3>\n' +
-    '      <a href="' + p + 'knowledge/singapore-registration-guide">2026 新加坡公司注册完全指南</a><a href="' + p + 'knowledge/us-company-tax-policy">美国公司税收政策解读</a><a href="' + p + 'knowledge/cross-border-compliance">跨境电商出海合规全方案</a><a href="' + p + 'knowledge/registration-cost-comparison">各国注册周期与费用对比</a><a href="' + p + 'knowledge/odi-vie-guide">ODI 备案与 VIE 架构指南</a><a href="' + p + 'knowledge/hk-vs-sg-company">香港 vs 新加坡公司对比</a><a href="' + p + 'knowledge/cayman-vs-bvi">开曼 vs BVI 离岸对比</a><a href="' + p + 'knowledge/overseas-bank-account-guide">海外银行开户指南</a><a href="' + p + 'news">政策动态</a>\n' +
+    '      <a href="' + p + 'knowledge/singapore-registration-guide">2027 新加坡公司注册完全指南</a><a href="' + p + 'knowledge/us-company-tax-policy">美国公司税收政策解读</a><a href="' + p + 'knowledge/cross-border-compliance">跨境电商出海合规全方案</a><a href="' + p + 'knowledge/registration-cost-comparison">各国注册周期与费用对比</a><a href="' + p + 'knowledge/odi-vie-guide">ODI 备案与 VIE 架构指南</a><a href="' + p + 'knowledge/hk-vs-sg-company">香港 vs 新加坡公司对比</a><a href="' + p + 'knowledge/cayman-vs-bvi">开曼 vs BVI 离岸对比</a><a href="' + p + 'knowledge/overseas-bank-account-guide">海外银行开户指南</a><a href="' + p + 'news">政策动态</a>\n' +
     '    </div>\n' +
     '    <div class="footer-col"><h3>关于</h3>\n' +
     '      <a href="' + p + 'about">公司简介</a><a href="' + p + 'global-network">全球网络</a><a href="' + p + 'delivery-tracking">交付追踪</a><a href="' + p + 'cases">客户案例</a><a href="' + p + 'contact">联系我们</a><a href="' + p + 'tools/cost-calculator">成本速查</a>\n' +
     '    </div>\n' +
     '  </div>\n' +
     '  <div class="footer-bottom">\n' +
-    '    <div>Copyright © 2023-2026 华企环球（深圳）国际咨询有限公司 All Rights Reserved</div>\n' +
+    '    <div>Copyright © 2023-2027 华企环球（深圳）国际咨询有限公司 All Rights Reserved</div>\n' +
     '    <div class="footer-disclaimer">免责声明:本网站内容仅供参考,各国政策、办理周期与费用以最新官方信息及双方合同约定为准。如需专业意见,请联系我们的顾问团队。</div>\n' +
     '  </div>\n' +
     '</div></footer>';
@@ -310,7 +310,7 @@ function enFooter() {
       return '    <div class="footer-col"><h3>' + c[0] + '</h3>\n      ' +
         c[1].map(function (l) { return '<a href="' + l[0] + '">' + l[1] + '</a>'; }).join('') + '\n    </div>\n';
     }).join('') +
-    '  </div>\n  <div class="footer-bottom">\n    <div>Copyright © 2023-2026 Huaqi Global (Shenzhen) International Consulting Co., Ltd.</div>\n' +
+    '  </div>\n  <div class="footer-bottom">\n    <div>Copyright © 2023-2027 Huaqi Global (Shenzhen) International Consulting Co., Ltd.</div>\n' +
     '    <div class="footer-disclaimer">Information on this site is for general reference only. Registration timelines, government fees and requirements vary by jurisdiction and are subject to change — please confirm with our advisors before making decisions.</div>\n' +
     '  </div>\n</div></footer>';
 }

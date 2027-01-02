@@ -13,7 +13,7 @@ module.exports = {
   sg: {
     lead: '新加坡注册前后的关键判断,这几篇讲得更细。',
     items: [
-      { l: '/knowledge/singapore-registration-guide', t: '2026 新加坡公司注册指南', d: 'Pte Ltd 与独资企业怎么选、注册资本与本地董事的实操口径。' },
+      { l: '/knowledge/singapore-registration-guide', t: '2027 新加坡公司注册指南', d: 'Pte Ltd 与独资企业怎么选、注册资本与本地董事的实操口径。' },
       { l: '/knowledge/sg-annual-return-audit-exemption', t: '新加坡公司年审与审计豁免', d: '三项指标怎么算、豁免后仍需履行的申报义务。' },
       { l: '/knowledge/hk-vs-sg-company', t: '香港 vs 新加坡公司对比', d: '税制、开户难度与融资场景的横向对照。' },
       { l: '/knowledge/overseas-bank-account-guide', t: '海外银行开户指南', d: '开户材料、周期与银行选择的判断顺序。' }

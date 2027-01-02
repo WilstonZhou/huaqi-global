@@ -90,12 +90,12 @@ function write(file, content) {
 (function () {
   var p = '../';
   var items = [
-    { flag: '🇸🇬', title: '新加坡 SUTE 初创企业免税计划要点', date: '政策信息更新于 2026 年', desc: '新成立公司前 3 年首 20 万新元应税利润可享受减免:首 10 万新元豁免 75%,次 10 万新元豁免 50%。具体以 IRAS 最新公告为准。', link: '../knowledge/singapore-registration-guide' },
-    { flag: '🇺🇸', title: '美国 FinCEN BOI 受益所有人申报持续收紧', date: '政策信息更新于 2026 年', desc: '美国公司须向 FinCEN 申报受益所有人信息,逾期面临每日罚款(标准随年度调整,以 FinCEN 最新公告为准)。注册美国公司的企业务必同步完成申报。', link: '../knowledge/us-company-tax-policy' },
-    { flag: '🇹🇭', title: '泰国 BOI 投资促进优惠持续加码', date: '政策信息更新于 2026 年', desc: '制造业与高附加值产业可申请 BOI 优惠:100% 外资持股、企业所得税减免、进口设备关税豁免等。建厂企业建议注册前完成评估。', link: '../solutions/manufacturing' },
-    { flag: '🇲🇾', title: '马来西亚 SSM 年度申报要求提示', date: '政策信息更新于 2026 年', desc: '马来西亚公司须按时完成 SSM 年度申报与财务报表备案,逾期将产生罚款。华企环球 SSM 持牌秘书团队提供申报与提醒服务。', link: '../services/annual-review' },
-    { flag: '🇯🇵', title: '日本 JCT 发票制度:跨境电商合规关键', date: '政策信息更新于 2026 年', desc: '2023 年 10 月起日本实施 JCT 发票制度,面向 B 端客户的卖家须持有合规 JCT 注册号才能开具有效发票。日本仓发货商家建议尽快办理。', link: '../knowledge/cross-border-compliance' },
-    { flag: '🇪🇺', title: '欧盟 VAT / EPR 合规:13 国 VAT + 22 项 EPR', date: '政策信息更新于 2026 年', desc: '跨境电商欧盟站需关注 13 国 VAT 注册与包装法、电池法、WEEE、欧代英代等 22 项 EPR 义务,合规前置成本远低于违规成本。', link: '../knowledge/cross-border-compliance' }
+    { flag: '🇸🇬', title: '新加坡 SUTE 初创企业免税计划要点', date: '政策信息更新于 2027 年', desc: '新成立公司前 3 年首 20 万新元应税利润可享受减免:首 10 万新元豁免 75%,次 10 万新元豁免 50%。具体以 IRAS 最新公告为准。', link: '../knowledge/singapore-registration-guide' },
+    { flag: '🇺🇸', title: '美国 FinCEN BOI 受益所有人申报持续收紧', date: '政策信息更新于 2027 年', desc: '美国公司须向 FinCEN 申报受益所有人信息,逾期面临每日罚款(标准随年度调整,以 FinCEN 最新公告为准)。注册美国公司的企业务必同步完成申报。', link: '../knowledge/us-company-tax-policy' },
+    { flag: '🇹🇭', title: '泰国 BOI 投资促进优惠持续加码', date: '政策信息更新于 2027 年', desc: '制造业与高附加值产业可申请 BOI 优惠:100% 外资持股、企业所得税减免、进口设备关税豁免等。建厂企业建议注册前完成评估。', link: '../solutions/manufacturing' },
+    { flag: '🇲🇾', title: '马来西亚 SSM 年度申报要求提示', date: '政策信息更新于 2027 年', desc: '马来西亚公司须按时完成 SSM 年度申报与财务报表备案,逾期将产生罚款。华企环球 SSM 持牌秘书团队提供申报与提醒服务。', link: '../services/annual-review' },
+    { flag: '🇯🇵', title: '日本 JCT 发票制度:跨境电商合规关键', date: '政策信息更新于 2027 年', desc: '2023 年 10 月起日本实施 JCT 发票制度,面向 B 端客户的卖家须持有合规 JCT 注册号才能开具有效发票。日本仓发货商家建议尽快办理。', link: '../knowledge/cross-border-compliance' },
+    { flag: '🇪🇺', title: '欧盟 VAT / EPR 合规:13 国 VAT + 22 项 EPR', date: '政策信息更新于 2027 年', desc: '跨境电商欧盟站需关注 13 国 VAT 注册与包装法、电池法、WEEE、欧代英代等 22 项 EPR 义务,合规前置成本远低于违规成本。', link: '../knowledge/cross-border-compliance' }
   ];
   // 锚文本唯一化(seo-audit: anchor-ambiguous):同一按钮文字不再指向多个页面
   var btnLabels = {
@@ -148,12 +148,12 @@ function write(file, content) {
 (function () {
   var p = '../';
   var articles = [
-    { t: '2026 新加坡公司注册完全指南', d: 'ACRA 全流程、SUTE 免税、费用明细与开户联动', l: 'singapore-registration-guide', tag: '国家指南' },
+    { t: '2027 新加坡公司注册完全指南', d: 'ACRA 全流程、SUTE 免税、费用明细与开户联动', l: 'singapore-registration-guide', tag: '国家指南' },
     { t: '美国公司税收政策解读:LLC 与 INC 怎么选?', d: '税务差异、特拉华优势、EIN 与 BOI 申报', l: 'us-company-tax-policy', tag: '政策解读' },
     { t: '跨境电商出海合规全方案:VAT/EPR/商标/银行', d: '欧洲 VAT、EPR 包装法、商标与收款账户全链路', l: 'cross-border-compliance', tag: '行业方案' },
     { t: '香港公司 vs 新加坡公司:怎么选?', d: '税制、开户、融资、合规成本四维对比', l: 'hk-vs-sg-company', tag: '对比指南' },
     { t: '开曼 vs BVI:离岸公司怎么选?', d: '税务、上市、经济实质与年费成本对比', l: 'cayman-vs-bvi', tag: '对比指南' },
-    { t: '各国公司注册周期与费用对比(2026)', d: '八大热门市场注册周期与公开规费对照', l: 'registration-cost-comparison', tag: '费用参考' },
+    { t: '各国公司注册周期与费用对比(2027)', d: '八大热门市场注册周期与公开规费对照', l: 'registration-cost-comparison', tag: '费用参考' },
     { t: '海外银行开户指南:材料、周期与银行怎么选', d: '新加坡/香港/美国/马来开户材料与面签要点', l: 'overseas-bank-account-guide', tag: '操作指南' },
     { t: 'ODI 备案与 VIE 架构:跨境融资必读', d: 'ODI 流程、VIE/红筹区别、37 号文要点', l: 'odi-vie-guide', tag: '资本架构' },
     { t: '香港公司开户被拒:六个原因与补救顺序', d: '判断被拒在哪一步、单据链怎么补、何时该换银行', l: 'hk-bank-account-rejected', tag: '操作指南' },

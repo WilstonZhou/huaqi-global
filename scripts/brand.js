@@ -33,7 +33,7 @@ var BRAND = {
   logoSub: 'HQ10000',
 
   // 页脚版权行(法定主体)
-  copyright: 'Copyright © 2023-2026 华企环球（深圳）国际咨询有限公司 All Rights Reserved',
+  copyright: 'Copyright © 2023-2027 华企环球（深圳）国际咨询有限公司 All Rights Reserved',
 
   // 已废弃写法:出现即替换/删除
   banned: [
@@ -58,7 +58,7 @@ var BRAND = {
     'knowledge/overseas-bank-account-guide.html': '海外银行开户指南 | 材料、周期与银行怎么选',
     'services/company-registration.html': '海外公司注册 | 新加坡/香港/马来/美国·SSM持牌',
     'services/bank-account.html': '海外银行开户 | 汇丰/星展/华侨·远程开户',
-    'knowledge/singapore-registration-guide.html': '2026 新加坡公司注册指南 | Pte Ltd 与独资企业',
+    'knowledge/singapore-registration-guide.html': '2027 新加坡公司注册指南 | Pte Ltd 与独资企业',
     'services/other-services.html': '跨境合规全矩阵 | VAT 13国·EPR 22项·商标认证',
     'solutions/manufacturing.html': '制造业出海建厂 | 泰国/越南/印尼合规'
   }
