@@ -70,6 +70,7 @@ const PICKS = [
       { pages: ['services/bank-account.html', 'knowledge/overseas-bank-account-guide.html'], re: /一定能开到|开户.*拒/ },
       { pages: ['knowledge/overseas-bank-account-guide.html', 'services/bank-account.html'], re: /视频面签/ },
       { pages: ['services/bank-account.html'], re: /冻结/ },
+      { pages: ['services/bank-account.html'], re: /私人银行/ },
     ],
   },
   {
