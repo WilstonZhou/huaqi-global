@@ -109,7 +109,7 @@ articlePage({
   title: '香港公司 vs 新加坡公司:怎么选?',
   subtitle: '香港与新加坡都是中国企业出海的"首选双城",但税制、开户、融资与合规成本差异显著。本文从四个维度对比,帮您按业务场景做选择。',
   metaTitle: '香港vs新加坡公司怎么选？税制/开户/融资对比',
-  metaDesc: '香港公司与新加坡公司四维对比:税制、银行开户、融资能力、合规成本,结合业务场景给出2026选择建议,帮企业选对出海注册地。华企环球两地均可代办。',
+  metaDesc: '香港公司与新加坡公司四维对比:税制、银行开户、融资能力、合规成本,结合业务场景给出2027选择建议,帮企业选对出海注册地。华企环球两地均可代办。',
   keywords: '香港公司注册,新加坡公司注册,香港新加坡公司对比,出海注册地选择',
   publishDate: '2026-08-05',
   updateDate: '2026-09-16',
@@ -194,8 +194,8 @@ articlePage({
     }
   ],
   related: [
-    { t: '2026 新加坡公司注册完全指南', l: 'singapore-registration-guide' },
-    { t: '各国公司注册周期与费用对比(2026)', l: 'registration-cost-comparison' },
+    { t: '2027 新加坡公司注册完全指南', l: 'singapore-registration-guide' },
+    { t: '各国公司注册周期与费用对比(2027)', l: 'registration-cost-comparison' },
     { t: 'ODI 备案与 VIE 架构:跨境融资必读', l: 'odi-vie-guide' }
   ],
   faqs: [
@@ -304,9 +304,9 @@ articlePage({
 articlePage({
   slug: 'registration-cost-comparison',
   shortTitle: '各国注册周期与费用对比',
-  title: '各国公司注册周期与费用对比(2026)',
+  title: '各国公司注册周期与费用对比(2027)',
   subtitle: '新加坡、美国、香港、马来西亚、泰国、英国、日本、韩国八大热门市场的注册周期、政府规费与到场要求一表对比,帮你建立预算预期。',
-  metaTitle: '各国公司注册费用与周期对比(2026)| 八大市场',
+  metaTitle: '各国公司注册费用与周期对比(2027)| 八大市场',
   metaDesc: '八大热门市场公司注册周期与费用对比:监管机构、注册周期、是否到场、政府规费参考,附避坑建议。华企环球全程代办,可先对照公开规费评估预算。',
   keywords: '公司注册费用,注册周期对比,海外公司注册多少钱,新加坡美国香港注册对比',
   publishDate: '2026-08-03',
@@ -379,7 +379,7 @@ articlePage({
     }
   ],
   related: [
-    { t: '2026 新加坡公司注册完全指南', l: 'singapore-registration-guide' },
+    { t: '2027 新加坡公司注册完全指南', l: 'singapore-registration-guide' },
     { t: '海外银行开户指南:材料、周期与银行怎么选', l: 'overseas-bank-account-guide' },
     { t: '费用与周期说明', l: '../services/fees' }
   ],
@@ -472,8 +472,8 @@ articlePage({
     }
   ],
   related: [
-    { t: '2026 新加坡公司注册完全指南', l: 'singapore-registration-guide' },
-    { t: '各国公司注册周期与费用对比(2026)', l: 'registration-cost-comparison' },
+    { t: '2027 新加坡公司注册完全指南', l: 'singapore-registration-guide' },
+    { t: '各国公司注册周期与费用对比(2027)', l: 'registration-cost-comparison' },
     { t: '公司开户服务', l: '../services/bank-account' }
   ],
   faqs: [

@@ -297,14 +297,14 @@ module.exports = {
     title: '按服务类型查:最容易出问题的一步',
     desc: '把上面 32 个案例里反复出现的失败点压缩成一张表,点进去看具体做法。',
     rows: [
-      ['公司注册', '主体类型与执照范围选错,后面全要重做', '../services/company-registration', '查看注册服务'],
-      ['银行开户', '业务口径与单据对不上,准备再全也会被拒', '../services/bank-account', '查看开户服务'],
-      ['年审', '记错周年日或财年,换代理后无人提醒', '../services/annual-review', '查看年审服务'],
-      ['审计报税', '有经营却零申报,补做成本最高', '../services/audit', '查看审计服务'],
-      ['税务筹划', '只看税率不看居民身份与利润汇回', '../services/tax-planning', '查看税务服务'],
-      ['商标注册', '申请前不检索,驳回后官费不退', '../services/trademark', '查看商标服务'],
-      ['公司注销', '欠年报欠税未清,注销走不完', '../services/company-deregistration', '查看注销服务'],
-      ['架构与资金', '境外架构搭好,境内登记没做', '../services/offshore', '查看离岸与架构']
+      ['公司注册', '主体类型与执照范围选错,后面全要重做', 'services/company-registration', '查看注册服务'],
+      ['银行开户', '业务口径与单据对不上,准备再全也会被拒', 'services/bank-account', '查看开户服务'],
+      ['年审', '记错周年日或财年,换代理后无人提醒', 'services/annual-review', '查看年审服务'],
+      ['审计报税', '有经营却零申报,补做成本最高', 'services/audit', '查看审计服务'],
+      ['税务筹划', '只看税率不看居民身份与利润汇回', 'services/tax-planning', '查看税务服务'],
+      ['商标注册', '申请前不检索,驳回后官费不退', 'services/trademark', '查看商标服务'],
+      ['公司注销', '欠年报欠税未清,注销走不完', 'services/company-deregistration', '查看注销服务'],
+      ['架构与资金', '境外架构搭好,境内登记没做', 'services/offshore', '查看离岸与架构']
     ]
   }
 };

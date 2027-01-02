@@ -26,8 +26,8 @@ window.HQ_DATA = {
     coreCountries: '60+', // 可办理国家/地区
     clientsServed: '10万+',
     casesCount: '', // 不再单独宣传案例数
-    experienceYears: 8, // 出海落地合规服务精研(2018-2026)
-    coreFocusYears: 8, // 8 年出海落地合规服务精研(2018-2026)
+    experienceYears: 9, // 出海落地合规服务精研(2018-2027)
+    coreFocusYears: 8, // 9 年出海落地合规服务精研(2018-2026)
     // 团队规模
     team: {
       totalSize: '300+',
@@ -49,7 +49,7 @@ window.HQ_DATA = {
     mission: '让出海生意更简单,让身份规划无难事',
     values: '成就客户,共创共赢',
     slogan: '连接全球机遇,成就商业新高度',
-    copyright: 'Copyright © 2023-2026 华企环球（深圳）国际咨询有限公司 All Rights Reserved'
+    copyright: 'Copyright © 2023-2027 华企环球（深圳）国际咨询有限公司 All Rights Reserved'
   },
 
   // ============ 全球海外分支机构(含深圳总部) ============
@@ -501,7 +501,7 @@ window.HQ_DATA = {
   knowledge: [
     {
       id: 'singapore-registration-guide',
-      title: '2026 新加坡公司注册完全指南',
+      title: '2027 新加坡公司注册完全指南',
       category: '国家指南',
       tag: 'SEO 高价值',
       excerpt: '从公司类型、注册条件、办理流程到费用明细,一文讲清新加坡公司注册全部要点。涵盖 ACRA 最新政策、UEN 申请、私人有限公司(Pte Ltd)全流程。',
@@ -526,7 +526,7 @@ window.HQ_DATA = {
       title: '跨境电商出海合规全方案:VAT/EPR/商标/银行',
       category: '行业方案',
       tag: '实战',
-      excerpt: '从亚马逊、Shopify 到独立站,梳理欧洲 VAT、EPR 包装法、海外商标布局、收款账户搭建全链路合规要点,附 2026 最新政策更新。',
+      excerpt: '从亚马逊、Shopify 到独立站,梳理欧洲 VAT、EPR 包装法、海外商标布局、收款账户搭建全链路合规要点,附 2027 最新政策更新。',
       readTime: '12 分钟',
       publishDate: '2026-07-10',
       link: 'knowledge/cross-border-compliance',
@@ -537,7 +537,7 @@ window.HQ_DATA = {
       title: '香港公司 vs 新加坡公司:怎么选?',
       category: '对比指南',
       tag: '蓝海',
-      excerpt: '从税制、开户、融资、合规成本四个维度对比香港与新加坡公司,结合业务场景给出选择建议,附 2026 年最新政策要点。',
+      excerpt: '从税制、开户、融资、合规成本四个维度对比香港与新加坡公司,结合业务场景给出选择建议,附 2027 年最新政策要点。',
       readTime: '9 分钟',
       publishDate: '2026-08-05',
       link: 'knowledge/hk-vs-sg-company',
@@ -556,7 +556,7 @@ window.HQ_DATA = {
     },
     {
       id: 'registration-cost-comparison',
-      title: '各国公司注册周期与费用对比(2026)',
+      title: '各国公司注册周期与费用对比(2027)',
       category: '费用参考',
       tag: '核验',
       excerpt: '新加坡、美国、香港、马来西亚、泰国、英国、日本、韩国八大热门市场注册周期与公开规费对比,帮你建立预算预期,规避隐形消费。',
@@ -648,7 +648,7 @@ window.HQ_DATA = {
   // ============ 客户案例与数据 ============
   stats: [
     { value: '60+', label: '国家/地区', unit: '均可办理' },
-    { value: '8 年', label: '出海落地', unit: '合规服务精研' },
+    { value: '9 年', label: '出海落地', unit: '合规服务精研' },
     { value: '300+', label: '专业人员（含集团/合作网络）', unit: '' },
     { value: '10万+', label: '团队累计服务企业用户', unit: '' },
     { value: '2023', label: '运营主体成立', unit: '' },
@@ -799,7 +799,7 @@ window.HQ_DATA = {
   // ============ 相关文章推荐映射(知识中心内容集群) ============
   relatedArticles: {
     'default': [
-      { title: '2026新加坡公司注册完全指南', desc: '流程·费用·材料·避坑', url: 'knowledge/singapore-registration-guide' },
+      { title: '2027新加坡公司注册完全指南', desc: '流程·费用·材料·避坑', url: 'knowledge/singapore-registration-guide' },
       { title: '香港公司 vs 新加坡公司:怎么选?', desc: '税制/开户/融资能力对比', url: 'knowledge/hk-vs-sg-company' },
       { title: '各国公司注册周期与费用对比', desc: '八大热门市场一表看懂', url: 'knowledge/registration-cost-comparison' },
       { title: '海外银行开户指南', desc: '材料清单·周期·银行怎么选', url: 'knowledge/overseas-bank-account-guide' }
@@ -810,7 +810,7 @@ window.HQ_DATA = {
       { title: '海外银行开户指南', desc: '新加坡/香港/美国开户材料与要点', url: 'knowledge/overseas-bank-account-guide' }
     ],
     'knowledge/us-company-tax-policy': [
-      { title: '2026新加坡公司注册完全指南', desc: '新加坡税制与注册要点', url: 'knowledge/singapore-registration-guide' },
+      { title: '2027新加坡公司注册完全指南', desc: '新加坡税制与注册要点', url: 'knowledge/singapore-registration-guide' },
       { title: '各国公司注册周期与费用对比', desc: '美国与其他市场成本对比', url: 'knowledge/registration-cost-comparison' },
       { title: '跨境电商出海合规全方案', desc: 'VAT/EPR/认证合规要点', url: 'knowledge/cross-border-compliance' }
     ],
@@ -820,7 +820,7 @@ window.HQ_DATA = {
       { title: '各国公司注册周期与费用对比', desc: '合规主体设立成本', url: 'knowledge/registration-cost-comparison' }
     ],
     'knowledge/hk-vs-sg-company': [
-      { title: '2026新加坡公司注册完全指南', desc: '新加坡注册流程详解', url: 'knowledge/singapore-registration-guide' },
+      { title: '2027新加坡公司注册完全指南', desc: '新加坡注册流程详解', url: 'knowledge/singapore-registration-guide' },
       { title: '开曼 vs BVI:离岸公司怎么选?', desc: '上市/经济实质/成本对比', url: 'knowledge/cayman-vs-bvi' },
       { title: '各国公司注册周期与费用对比', desc: '香港与新加坡费用对比', url: 'knowledge/registration-cost-comparison' }
     ],
@@ -830,12 +830,12 @@ window.HQ_DATA = {
       { title: '各国公司注册周期与费用对比', desc: '离岸 vs 在岸成本对比', url: 'knowledge/registration-cost-comparison' }
     ],
     'knowledge/registration-cost-comparison': [
-      { title: '2026新加坡公司注册完全指南', desc: '新加坡注册流程与费用', url: 'knowledge/singapore-registration-guide' },
+      { title: '2027新加坡公司注册完全指南', desc: '新加坡注册流程与费用', url: 'knowledge/singapore-registration-guide' },
       { title: '香港公司 vs 新加坡公司:怎么选?', desc: '两大市场费用与税制对比', url: 'knowledge/hk-vs-sg-company' },
       { title: '开曼 vs BVI:离岸公司怎么选?', desc: '离岸公司费用与维护成本', url: 'knowledge/cayman-vs-bvi' }
     ],
     'knowledge/overseas-bank-account-guide': [
-      { title: '2026新加坡公司注册完全指南', desc: '注册后开户流程', url: 'knowledge/singapore-registration-guide' },
+      { title: '2027新加坡公司注册完全指南', desc: '注册后开户流程', url: 'knowledge/singapore-registration-guide' },
       { title: '美国公司税收政策解读', desc: '美国开户与EIN税号', url: 'knowledge/us-company-tax-policy' },
       { title: '跨境电商出海合规全方案', desc: '收款与VAT合规联动', url: 'knowledge/cross-border-compliance' }
     ],

@@ -50,7 +50,7 @@ module.exports = [
       { q: '新加坡公司注册要多久?需要本人到场吗?', a: '标准流程 5-7 个工作日即可完成,全程代办无需本人到场。注册完成后银行开户通常采用视频面签,也无需赴新。' },
       { q: '注册后每年的维护成本包括哪些?', a: '年度维护主要包括公司秘书年费、注册地址年费、年报(ACRA Annual Return)申报与税务申报(Form C-S/ECI),具体为定制报价。即使公司休眠也须按时申报,否则面临罚款甚至除名。' }
     ],
-    article: { title: '2026 新加坡公司注册完全指南', link: '../knowledge/singapore-registration-guide' },
+    article: { title: '2027 新加坡公司注册完全指南', link: '../knowledge/singapore-registration-guide' },
     related: [
       { t: '新加坡公司开户', d: 'DBS/OCBC/UOB 视频面签,4-6 周激活', l: '../services/bank-account' },
       { t: '新加坡公司年审', d: 'ACRA 年报 + 秘书服务', l: '../services/annual-review' },

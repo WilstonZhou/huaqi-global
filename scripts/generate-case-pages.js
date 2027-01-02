@@ -66,7 +66,7 @@ data.groups.forEach(function (g, gi) {
     prefix: p,
     canonical: 'https://hq10000.com/cases/' + g.slug,
     title: (g.seoTitle || (CN[g.key] + '案例:' + g.items.length + ' 个脱敏实例与处理路径')) + ' | 华企环球',
-    desc: '华企环球' + CN[g.key] + '案例库:' + g.items.length + ' 个脱敏实例,每条写明情形、处理、结果与提示,并附' + CN[g.key] + '前的检查清单与常见问题。',
+    desc: '华企环球' + CN[g.key] + '案例库:' + g.items.length + ' 个脱敏实例,每条写明情形、处理过程、结果与关键提示,并附' + CN[g.key] + '前的检查清单与常见问题,方便对照自身情况判断下一步。',
     keywords: CN[g.key] + '案例,出海案例,华企环球案例,' + g.key,
     schemas: [lib.faqSchema(g.faqs),
       lib.breadcrumbSchema([
